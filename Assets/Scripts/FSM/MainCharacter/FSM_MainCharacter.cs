@@ -129,7 +129,7 @@ public class MainCharacter_Dash : FSM
     public const float MaxDistance = 5f;
     const float DashSpeed = 12f;
     // 잔상 간격 : 잔상마다 DashGhost.LifeTime 동안 남아 줄지어 보임
-    const float GhostInterval = 0.02f;
+    const float GhostInterval = 0.03f;
 
     MainCharacter mainCharacter = null;
     float ghostTime = 0f;
