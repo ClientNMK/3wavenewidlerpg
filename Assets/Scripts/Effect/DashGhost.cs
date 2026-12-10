@@ -7,7 +7,7 @@ public class DashGhost : MonoBehaviour
     [SerializeField] SpriteRenderer spriteRenderer = null;
 
     const float StartAlpha = 1f;
-    const float LifeTime = 0.75f;
+    const float LifeTime = 0.4f;
 
     float curTime = 0f;
 
