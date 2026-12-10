@@ -1,0 +1,97 @@
+skeleton.png
+size:2029,1512
+filter:Linear,Linear
+pma:true
+scale:0.5
+1
+bounds:1806,287,78,80
+offsets:176,172,428,424
+10
+bounds:1197,92,299,287
+offsets:62,78,428,424
+11
+bounds:586,2,279,226
+offsets:78,90,428,424
+rotate:90
+12
+bounds:1800,455,272,220
+offsets:84,89,428,424
+rotate:90
+13
+bounds:1980,884,262,43
+offsets:90,261,428,424
+rotate:90
+14
+bounds:1672,1105,262,41
+offsets:90,262,428,424
+2
+bounds:1228,709,389,386
+offsets:19,22,428,424
+rotate:90
+3
+bounds:424,678,406,409
+offsets:9,7,428,424
+4
+bounds:2,251,415,412
+offsets:7,7,428,424
+5
+bounds:849,1100,407,410
+offsets:9,7,428,424
+6
+bounds:832,699,394,394
+offsets:16,13,428,424
+7
+bounds:832,349,348,363
+offsets:59,24,428,424
+rotate:90
+8
+bounds:822,3,344,360
+offsets:60,25,428,424
+rotate:90
+9
+bounds:1505,102,299,291
+offsets:63,78,428,424
+skill hit/1
+bounds:1806,369,82,84
+offsets:174,170,428,424
+skill hit/10
+bounds:1505,395,312,293
+offsets:56,74,428,424
+rotate:90
+skill hit/11
+bounds:2,15,291,234
+offsets:73,87,428,424
+skill hit/12
+bounds:295,18,289,231
+offsets:76,86,428,424
+skill hit/13
+bounds:1184,31,280,59
+offsets:80,254,428,424
+skill hit/14
+bounds:1498,44,279,56
+offsets:81,255,428,424
+skill hit/2
+bounds:424,283,396,393
+offsets:15,19,428,424
+skill hit/3
+bounds:430,1095,417,415
+offsets:3,4,428,424
+skill hit/4
+bounds:2,1089,426,421
+offsets:1,2,428,424
+skill hit/5
+bounds:2,665,420,422
+offsets:2,1,428,424
+skill hit/6
+bounds:1258,1105,412,405
+offsets:7,5,428,424
+skill hit/7
+bounds:1616,729,362,374
+offsets:51,16,428,424
+skill hit/8
+bounds:1672,1148,355,362
+offsets:51,23,428,424
+skill hit/9
+bounds:1197,381,316,306
+offsets:53,69,428,424
+rotate:90

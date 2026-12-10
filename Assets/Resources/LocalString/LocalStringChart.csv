@@ -1,0 +1,976 @@
+String_Id,Kr,En,Ja,TW
+Msg_GuestLogin_Confirm,<color=#FF0000>※로그아웃 및 앱 재설치 시 계정 복구가 불가능 합니다</color> \n 게스트 계정으로 로그인 하시겠습니까?,<color=#FF0000>※로그아웃 및 앱 재설치 시 계정 복구가 불가능 합니다</color> \n 게스트 계정으로 로그인 하시겠습니까?,<color=#FF0000>※로그아웃 및 앱 재설치 시 계정 복구가 불가능 합니다</color> \n 게스트 계정으로 로그인 하시겠습니까?,<color=#FF0000>※로그아웃 및 앱 재설치 시 계정 복구가 불가능 합니다</color> \n 게스트 계정으로 로그인 하시겠습니까?
+Msg_CheckRequiredAgreement,약관에 동의해주세요.,약관에 동의해주세요.,약관에 동의해주세요.,약관에 동의해주세요.
+Name_TouchToClose,터치하여 닫기,터치하여 닫기,터치하여 닫기,터치하여 닫기
+Msg_TouchToStart,터치하여 시작,터치하여 시작,터치하여 시작,터치하여 시작
+Msg_DuplicateNickname,중복된 닉네임 입니다.,중복된 닉네임 입니다.,중복된 닉네임 입니다.,중복된 닉네임 입니다.
+Msg_NotCorrectNickname,사용할수 없는 닉네임 입니다.,사용할수 없는 닉네임 입니다.,사용할수 없는 닉네임 입니다.,사용할수 없는 닉네임 입니다.
+Name_Character,캐릭터,Character,キャラクター,角色
+Name_Equipment,장비,Equipment,装備,裝備
+Name_Skill,스킬,Skill,スキル,技能
+Name_Mission,미션,Mission,ミッション,任務
+Name_Shop,상점,Shop,ショップ,商店
+Name_Contents,컨텐츠,Contents,コンテンツ,內容
+Name_Growth,성장,Growth,成長,成長
+Name_Summon,소환,Summon,召喚,召喚
+Name_CombatPower,전투력,Power,戦闘力,戰鬥力
+Msg_RequiredStage,스테이지 {0} 도달 시 열립니다.,Unlocks at stage {0}.,ステージ{0}到達で解放されます。,到達關卡{0}後解鎖。
+Name_Ranking,랭킹,Ranking,ランキング,排行
+Name_Post,우편,Mail,メール,郵件
+Name_Setting,설정,Settings,設定,設定
+Name_SleepMode,절전모드,Sleep Mode,省電力モード,省電模式
+Name_Active,액티브,Active,アクティブ,主動
+Name_Passive,패시브,Passive,パッシブ,被動
+Name_Equip,장착,Equip,装備,裝備
+Name_Unequip,해제,Unequip,解除,解除
+Msg_SelectEquipSlot,장착할 슬롯을 선택하세요,Select a slot to equip,装備するスロットを選択してください,請選擇要裝備的欄位
+Msg_SkillCoolTime,쿨타임 {0}초,Cooldown {0}s,クールタイム {0}秒,冷卻 {0}秒
+Msg_SkillOpenJob,{0}차 전직 시 획득,Unlocks at job tier {0},{0}次転職で獲得,第{0}次轉職時獲得
+Name_Preset,프리셋,Preset,プリセット,預設
+Skill_Name_1,화살비,Arrow Rain,アローレイン,箭雨
+Skill_Desc_1,전방에 화살비를 쏟아 범위 안의 적에게 피해를 입힙니다.,Rains arrows on enemies ahead.,前方に矢の雨を降らせ範囲内の敵にダメージを与えます。,向前方降下箭雨，對範圍內敵人造成傷害。
+Msg_ComingSoon,준비 중입니다,Coming soon,準備中です,準備中
+Name_GoldUpgrade,골드 강화,Gold Upgrade,ゴールド強化,金幣強化
+Name_StatUpgrade,스탯 강화,Stat Upgrade,ステータス強化,屬性強化
+Name_Job,전직,Advancement,転職,轉職
+Name_Relic,유물,Relics,遺物,遺物
+Name_Growth_Popup,성장,Growth,成長,成長
+Name_HaveGold,보유 골드,Gold,所持ゴールド,持有金幣
+Name_HaveExp,보유 경험치,EXP,所持経験値,持有經驗
+Name_HaveStatPoint,보유 스탯 포인트,Stat Points,所持ステータスポイント,持有屬性點
+Name_HaveRelic,보유 유물,Relics Owned,所持遺物,持有遺物
+Name_Upgrade,강화,Upgrade,強化,強化
+Name_LevelUp,레벨업,Level Up,レベルアップ,升級
+Name_Reset,초기화,Reset,リセット,重置
+Name_EnhanceAll,일괄 강화,Upgrade All,一括強化,全部強化
+Name_RelicSummon,유물 소환,Summon,遺物召喚,遺物召喚
+Name_NotOwned,미획득,Not Owned,未獲得,未獲得
+Name_JobCondition,전직 조건,Requirements,転職条件,轉職條件
+Name_JobReward,전직 보상,Rewards,転職報酬,轉職獎勵
+Name_GetSkill,스킬 획득,Skills,スキル獲得,獲得技能
+Name_RewardStat,능력치,Stats,能力値,能力值
+Name_Current,현재,Current,現在,目前
+Name_JobMax,최종 전직 완료,Final advancement reached,最終転職完了,已完成最終轉職
+Msg_LevelUpStatPoint,레벨업마다 스탯 포인트 +{0},+{0} stat points per level,レベルアップごとにステータスポイント+{0},每次升級屬性點+{0}
+Msg_RequireGoldMaxLevel,{0} 최대 레벨 달성 시 개방,Unlocks at max {0},{0}最大レベルで解放,{0}達到最高等級時解鎖
+Msg_RequireCharLevel,캐릭터 레벨 {0} 달성 시 개방,Unlocks at Lv.{0},キャラクターレベル{0}で解放,角色等級{0}時解鎖
+Msg_JobDungeonStep,시련 던전 {0}단계 클리어,Clear Trial stage {0},試練ダンジョン{0}段階クリア,通關試煉地城第{0}階段
+Msg_JobTier,{0}차 전직,Tier {0},{0}次転職,第{0}次轉職
+Msg_SummonLevel,소환 Lv.{0},Summon Lv.{0},召喚Lv.{0},召喚Lv.{0}
+Name_Grade_1,일반,Common,ノーマル,普通
+Name_Grade_2,고급,Uncommon,アンコモン,高級
+Name_Grade_3,희귀,Rare,レア,稀有
+Name_Grade_4,영웅,Epic,エピック,英雄
+Name_Grade_5,전설,Legendary,レジェンド,傳說
+Job_Name_0,길거리 용병,Street Mercenary,野良傭兵,街頭傭兵
+Job_Name_1,수련 기사,Trainee Knight,見習い騎士,見習騎士
+Job_Name_2,칠흑의 기사,Pitch-black Knight,漆黒の騎士,漆黑騎士
+Job_Name_3,그림자 군주,Shadow Lord,影の君主,暗影君主
+Job_Name_4,죽음의 기사,Death Knight,死の騎士,死亡騎士
+Job_Name_5,심연의 기사,Abyss Knight,深淵の騎士,深淵騎士
+Job_Name_6,심연의 용기사,Abyss Dragon Knight,深淵の竜騎士,深淵龍騎士
+Stat_Name_1,공격력,Attack,攻撃力,攻擊力
+Stat_Name_2,공격력 %,Attack %,攻撃力%,攻擊力%
+Stat_Name_3,각성 공격력 %,Awakening Attack %,覚醒攻撃力%,覺醒攻擊力%
+Stat_Name_4,장비 공격력 %,Equipment Attack %,装備攻撃力%,裝備攻擊力%
+Stat_Name_5,유물 공격력 %,Relic Attack %,遺物攻撃力%,遺物攻擊力%
+Stat_Name_6,레벨 스탯 공격력 %,Level Stat Attack %,レベルステータス攻撃力%,等級屬性攻擊力%
+Stat_Name_201,체력,HP,体力,生命
+Stat_Name_202,체력 %,HP %,体力%,生命%
+Stat_Name_203,각성 체력 %,Awakening HP %,覚醒体力%,覺醒生命%
+Stat_Name_204,장비 체력 %,Equipment HP %,装備体力%,裝備生命%
+Stat_Name_205,유물 체력 %,Relic HP %,遺物体力%,遺物生命%
+Stat_Name_206,레벨 스탯 체력 %,Level Stat HP %,レベルステータス体力%,等級屬性生命%
+Stat_Name_501,이동 속도,Move Speed,移動速度,移動速度
+Stat_Name_502,이동 속도 %,Move Speed %,移動速度%,移動速度%
+Stat_Name_503,공격 속도,Attack Speed,攻撃速度,攻擊速度
+Stat_Name_504,공격 속도 %,Attack Speed %,攻撃速度%,攻擊速度%
+Stat_Name_601,치명타 확률 1,Crit Rate 1,クリティカル率1,暴擊率1
+Stat_Name_602,치명타 확률 2,Crit Rate 2,クリティカル率2,暴擊率2
+Stat_Name_651,치명타 피해 1,Crit Damage 1,クリティカルダメージ1,暴擊傷害1
+Stat_Name_652,치명타 피해 2,Crit Damage 2,クリティカルダメージ2,暴擊傷害2
+Stat_Name_701,일반 몬스터 피해,Normal Monster Damage,通常モンスターダメージ,一般怪物傷害
+Stat_Name_702,보스 몬스터 피해,Boss Monster Damage,ボスモンスターダメージ,首領怪物傷害
+Stat_Name_703,스킬 피해,Skill Damage,スキルダメージ,技能傷害
+Stat_Name_801,골드 획득량,Gold Gain,ゴールド獲得量,金幣獲得量
+Stat_Name_802,경험치 획득량,EXP Gain,経験値獲得量,經驗獲得量
+Stat_Name_901,소환수 공격력,Summon Attack,召喚獣攻撃力,召喚獸攻擊力
+Stat_Name_902,소환수 체력,Summon HP,召喚獣体力,召喚獸生命
+Stat_Name_903,소환수 공격 속도,Summon Attack Speed,召喚獣攻撃速度,召喚獸攻擊速度
+Stat_Name_904,소환수 이동 속도,Summon Move Speed,召喚獣移動速度,召喚獸移動速度
+Stat_Name_905,1슬롯 소환 수,Slot 1 Summons,スロット1召喚数,欄位1召喚數
+Stat_Name_906,2슬롯 소환 수,Slot 2 Summons,スロット2召喚数,欄位2召喚數
+Stat_Name_907,3슬롯 소환 수,Slot 3 Summons,スロット3召喚数,欄位3召喚數
+Stat_Name_908,소환 쿨타임,Summon Cooldown,召喚クールタイム,召喚冷卻
+Stat_Name_909,소환 쿨타임 감소,Summon Cooldown Reduction,召喚クールタイム短縮,召喚冷卻縮減
+Name_Relic_501,녹슨 검자루,녹슨 검자루,녹슨 검자루,녹슨 검자루
+Name_Relic_502,낡은 심장석,낡은 심장석,낡은 심장석,낡은 심장석
+Name_Relic_503,흐린 매의 눈,흐린 매의 눈,흐린 매의 눈,흐린 매의 눈
+Name_Relic_504,닳은 장화 끈,닳은 장화 끈,닳은 장화 끈,닳은 장화 끈
+Name_Relic_505,금 간 방패 조각,금 간 방패 조각,금 간 방패 조각,금 간 방패 조각
+Name_Relic_506,부러진 송곳니,부러진 송곳니,부러진 송곳니,부러진 송곳니
+Name_Relic_507,망자의 일지,망자의 일지,망자의 일지,망자의 일지
+Name_Relic_508,도굴꾼의 주머니,도굴꾼의 주머니,도굴꾼의 주머니,도굴꾼의 주머니
+Name_Relic_509,까마귀 깃털,까마귀 깃털,까마귀 깃털,까마귀 깃털
+Name_Relic_510,피 묻은 왕관,피 묻은 왕관,피 묻은 왕관,피 묻은 왕관
+Name_Relic_511,해골 군단기,해골 군단기,해골 군단기,해골 군단기
+Name_Relic_521,칠흑의 단검,칠흑의 단검,칠흑의 단검,칠흑의 단검
+Name_Relic_522,고목의 수액,고목의 수액,고목의 수액,고목의 수액
+Name_Relic_523,심연의 갑주편,심연의 갑주편,심연의 갑주편,심연의 갑주편
+Name_Relic_524,저주받은 화살촉,저주받은 화살촉,저주받은 화살촉,저주받은 화살촉
+Name_Relic_525,뼈 사슬,뼈 사슬,뼈 사슬,뼈 사슬
+Name_Relic_526,망령의 등불,망령의 등불,망령의 등불,망령의 등불
+Name_Relic_527,처형인의 도끼날,처형인의 도끼날,처형인의 도끼날,처형인의 도끼날
+Name_Relic_528,고대 금화,고대 금화,고대 금화,고대 금화
+Name_Relic_529,현자의 두개골,현자의 두개골,현자의 두개골,현자의 두개골
+Name_Relic_530,도적왕의 반지,도적왕의 반지,도적왕의 반지,도적왕의 반지
+Name_Relic_531,핏빛 성배,핏빛 성배,핏빛 성배,핏빛 성배
+Name_Relic_532,불멸의 심장,불멸의 심장,불멸의 심장,불멸의 심장
+Name_Relic_533,망자의 방패,망자의 방패,망자의 방패,망자의 방패
+Name_Relic_534,꿰뚫는 창끝,꿰뚫는 창끝,꿰뚫는 창끝,꿰뚫는 창끝
+Name_Relic_535,학살자의 인장,학살자의 인장,학살자의 인장,학살자의 인장
+Name_Relic_536,심연의 눈,심연의 눈,심연의 눈,심연의 눈
+Name_Relic_537,광전사의 팔찌,광전사의 팔찌,광전사의 팔찌,광전사의 팔찌
+Name_Relic_538,군주의 망토,군주의 망토,군주의 망토,군주의 망토
+Name_Relic_539,그림자 군주의 홀,그림자 군주의 홀,그림자 군주의 홀,그림자 군주의 홀
+Name_Relic_540,멸망의 서,멸망의 서,멸망의 서,멸망의 서
+Name_SummonCount,{0}회 소환,Summon x{0},{0}回召喚,{0}次召喚
+Name_SkipEffect,연출 스킵,Skip,スキップ,跳過
+Name_AutoSummon,자동 소환,Auto Summon,自動召喚,自動召喚
+Name_Summon_1,무기,Weapon,武器,武器
+Name_Summon_2,방어구,Armor,防具,防具
+Name_Summon_3,투구,Helmet,兜,頭盔
+Name_Summon_4,장갑,Gloves,手袋,手套
+Name_Summon_5,신발,Shoes,靴,鞋子
+Name_Summon_11,유물,Relic,遺物,遺物
+Goods_Name_201,무기 소환권,Weapon Summon Ticket,武器召喚券,武器召喚券
+Goods_Name_202,방어구 소환권,Armor Summon Ticket,防具召喚券,防具召喚券
+Goods_Name_203,투구 소환권,Helmet Summon Ticket,兜召喚券,頭盔召喚券
+Goods_Name_204,장갑 소환권,Gloves Summon Ticket,手袋召喚券,手套召喚券
+Goods_Name_205,유물 소환권,Relic Summon Ticket,遺物召喚券,遺物召喚券
+Goods_Name_206,신발 소환권,Shoes Summon Ticket,靴召喚券,鞋子召喚券
+World_Name_1,지옥 성채,Hell Citadel,地獄の城砦,地獄城寨
+World_Name_2,저주받은 폐허,Cursed Ruins,呪われた廃墟,受詛廢墟
+World_Name_3,사막 무덤,Desert Tomb,砂漠の墓所,沙漠墓地
+World_Name_4,얼음 묘실,Frost Crypt,氷の墓室,冰霜墓室
+World_Name_5,용암 대장간,Lava Forge,溶岩の鍛冶場,熔岩鍛造場
+World_Name_6,그림자 성소,Shadow Sanctum,影の聖所,暗影聖所
+World_Name_7,망령의 늪,Wraith Marsh,亡霊の沼,亡靈沼澤
+World_Name_8,피의 제단,Blood Altar,血の祭壇,鮮血祭壇
+World_Name_9,심연의 문,Abyss Gate,深淵の門,深淵之門
+World_Name_10,마왕의 옥좌,Demon King's Throne,魔王の玉座,魔王王座
+World_Name_1001,골드 던전,Gold Dungeon,ゴールドダンジョン,黃金地城
+World_Name_1002,장비석 던전,Equipment Stone Dungeon,装備石ダンジョン,裝備石地城
+World_Name_1003,스킬석 던전,Skill Stone Dungeon,スキル石ダンジョン,技能石地城
+World_Name_2001,시련 던전,Trial Dungeon,試練ダンジョン,試煉地城
+Msg_DungeonStep,{0}단계,Step {0},{0}段階,{0}階段
+Name_Enter,입장,Enter,入場,入場
+Name_Reward,보상,Reward,報酬,獎勵
+Name_DungeonClear,던전 클리어,Dungeon Clear,ダンジョンクリア,地城通關
+Goods_Name_11,장비석,Equipment Stone,装備石,裝備石
+Goods_Name_12,스킬석,Skill Stone,スキル石,技能石
+Goods_Name_101,골드 던전 입장권,Gold Dungeon Key,ゴールドダンジョン入場券,黃金地城入場券
+Goods_Name_102,장비석 던전 입장권,Equipment Stone Dungeon Key,装備石ダンジョン入場券,裝備石地城入場券
+Goods_Name_103,스킬석 던전 입장권,Skill Stone Dungeon Key,スキル石ダンジョン入場券,技能石地城入場券
+Msg_DungeonSweep,{0} 소탕,{0} Sweep,{0} 掃討,{0} 掃蕩
+Msg_DungeonSweepStep,{0}단계 · 최고 클리어,Step {0} · Best Clear,{0}段階 · 最高クリア,{0}階段 · 最高通關
+Msg_DungeonSweepPer,1회 {0} × {1}회,{0} × {1},1回 {0} × {1}回,1次 {0} × {1}次
+Msg_SweepCount,{0}회,x{0},{0}回,{0}次
+Name_SweepReward,소탕 보상,Sweep Reward,掃討報酬,掃蕩獎勵
+Name_Cancel,취소,Cancel,キャンセル,取消
+Name_Game,게임,Game,ゲーム,遊戲
+Name_Account,계정,Account,アカウント,帳號
+Name_Sound,사운드,Sound,サウンド,音效
+Name_Bgm,배경음,Music,BGM,背景音樂
+Name_Sfx,효과음,Sound Effects,効果音,音效
+Name_Screen,화면,Display,画面,畫面
+Name_Effect,이펙트,Effects,エフェクト,特效
+Name_DamageText,데미지 숫자,Damage Numbers,ダメージ表示,傷害數字
+Name_ScreenShake,화면 흔들림,Screen Shake,画面の揺れ,畫面震動
+Name_Off,끔,Off,オフ,關閉
+Name_5Min,5분,5 min,5分,5分
+Name_10Min,10분,10 min,10分,10分
+Name_30Min,30분,30 min,30分,30分
+Name_Notification,알림,Notifications,通知,通知
+Name_Push,푸시 알림,Push Notifications,プッシュ通知,推播通知
+Name_NightPush,야간 푸시 (21~8시),Night Push (21-8h),夜間プッシュ (21~8時),夜間推播 (21~8點)
+Name_Etc,기타,Other,その他,其他
+Name_Language,언어,Language,言語,語言
+Name_Korean,한국어,한국어,한국어,한국어
+Name_English,English,English,English,English
+Name_Change,변경,Change,変更,變更
+Name_Copy,복사,Copy,コピー,複製
+Name_AccountLink,계정 연동,Link Account,アカウント連携,帳號綁定
+Name_GoogleLink,Google 계정 연동,Link Google,Google連携,綁定Google
+Name_AppleLink,Apple 계정 연동,Link Apple,Apple連携,綁定Apple
+Name_Link,연동하기,Link,連携,綁定
+Name_Support,고객 지원,Support,サポート,客服
+Name_Coupon,쿠폰 입력,Coupon,クーポン,兌換碼
+Name_RestorePurchase,구매 복원,Restore Purchases,購入の復元,恢復購買
+Name_Inquiry,고객 문의,Contact Us,お問い合わせ,聯絡客服
+Name_Terms,이용약관,Terms of Service,利用規約,服務條款
+Name_Privacy,개인정보 처리방침,Privacy Policy,プライバシーポリシー,隱私權政策
+Name_Community,커뮤니티,Community,コミュニティ,社群
+Name_Logout,로그아웃,Log Out,ログアウト,登出
+Name_DeleteAccount,계정 삭제,Delete Account,アカウント削除,刪除帳號
+Name_Delete,삭제,Delete,削除,刪除
+Name_NicknameChange,닉네임 변경,Change Nickname,ニックネーム変更,變更暱稱
+Name_Nickname,닉네임,Nickname,ニックネーム,暱稱
+Msg_NicknameMax,최대 8자,Up to 8 characters,最大8文字,最多8字
+Msg_Copied,복사했습니다.,Copied.,コピーしました。,已複製。
+Msg_LogoutConfirm,저장하고 로그아웃한 뒤 게임을 종료합니다.\n계속하시겠습니까?,Your progress will be saved and you will be logged out. The game will close.\nContinue?,保存してログアウトし、ゲームを終了します。\nよろしいですか?,將儲存進度並登出，然後關閉遊戲。\n要繼續嗎?
+Msg_LogoutFailed,로그아웃에 실패했습니다.,Failed to log out.,ログアウトに失敗しました。,登出失敗。
+Name_CharacterSelect,캐릭터 선택,Select Character,キャラクター選択,選擇角色
+Msg_CharacterSelectConfirm,저장하고 캐릭터 선택 화면으로 이동합니다.\n계속하시겠습니까?,Your progress will be saved and you will return to character selection.\nContinue?,保存してキャラクター選択画面に移動します。\nよろしいですか?,將儲存進度並返回角色選擇畫面。\n要繼續嗎?
+Msg_SaveFailed,저장에 실패했습니다. 잠시 후 다시 시도해 주세요.,Failed to save. Please try again later.,保存に失敗しました。しばらくしてから再度お試しください。,儲存失敗，請稍後再試。
+Msg_DeleteAccountConfirm,계정을 삭제하면 모든 진행 내용이 사라지며\n되돌릴 수 없습니다. 삭제하시겠습니까?,Deleting your account erases all progress\nand cannot be undone. Delete it?,アカウントを削除するとすべての進行状況が消え、\n元に戻せません。削除しますか?,刪除帳號後所有進度將消失且\n無法復原。確定刪除嗎?
+Msg_DeleteAccountFailed,계정 삭제에 실패했습니다.,Failed to delete the account.,アカウントの削除に失敗しました。,刪除帳號失敗。
+Msg_NicknameChanged,닉네임을 변경했습니다.,Nickname changed.,ニックネームを変更しました。,已變更暱稱。
+Name_Receive,받기,Claim,受け取る,領取
+Msg_ReceiveAll,모두 받기 ({0}),Claim All ({0}),すべて受け取る ({0}),全部領取 ({0})
+Msg_PostCount,받을 우편 {0}개,{0} mail to claim,受け取れるメール {0}件,可領取郵件 {0}封
+Msg_PostEmpty,받을 우편이 없습니다,No mail to claim,受け取れるメールはありません,沒有可領取的郵件
+Msg_PostEmptyDesc,운영자 선물과 랭킹 보상이 여기로 옵니다,Gifts and ranking rewards arrive here,運営からの贈り物とランキング報酬が届きます,營運禮物與排行獎勵會送到這裡
+Msg_PostFrom,보낸 이 : {0},From : {0},差出人 : {0},寄件者 : {0}
+Name_Operator,운영자,Admin,運営,營運
+Msg_DaysLeft,{0}일 남음,{0}d left,残り{0}日,剩餘{0}天
+Msg_HoursLeft,{0}시간 남음,{0}h left,残り{0}時間,剩餘{0}小時
+Msg_MinutesLeft,{0}분 남음,{0}m left,残り{0}分,剩餘{0}分
+Msg_PostReceived,보상을 받았습니다.,Rewards claimed.,報酬を受け取りました。,已領取獎勵。
+Name_Rank_Stage,스테이지,Stage,ステージ,關卡
+Name_Rank_CombatPower,전투력,Power,戦闘力,戰鬥力
+Name_MyRank,내 순위,My Rank,自分の順位,我的排名
+Msg_RankNone,순위 없음,Unranked,ランク外,未上榜
+Msg_RankReset_day,매일 정산,Settles daily,毎日集計,每日結算
+Msg_RankReset_week,매주 정산,Settles weekly,毎週集計,每週結算
+Msg_RankReset_month,매월 정산,Settles monthly,毎月集計,每月結算
+Msg_RankReset_infinity,상시 랭킹,Permanent ranking,常設ランキング,常駐排行
+Msg_RankReset_2months,2개월마다 정산,Settles every 2 months,2か月ごとに集計,每2個月結算
+Msg_RankReset_3months,3개월마다 정산,Settles every 3 months,3か月ごとに集計,每3個月結算
+Msg_RankReset_4months,4개월마다 정산,Settles every 4 months,4か月ごとに集計,每4個月結算
+Msg_RankReset_5months,5개월마다 정산,Settles every 5 months,5か月ごとに集計,每5個月結算
+Msg_RankReset_6months,6개월마다 정산,Settles every 6 months,6か月ごとに集計,每6個月結算
+Msg_RankReset_custom,기간 한정 랭킹,Limited-time ranking,期間限定ランキング,限時排行
+Msg_RankRewardTitle,{0} 랭킹 보상,{0} Ranking Rewards,{0}ランキング報酬,{0}排行獎勵
+Msg_RankRewardDesc,보상은 정산 후 우편으로 보내 드립니다,Rewards are sent by mail after settlement,報酬は集計後にメールで届きます,獎勵將於結算後以郵件發送
+Msg_RankRewardEmpty,설정된 보상이 없습니다,No rewards yet,報酬はありません,尚無獎勵
+Msg_RankOne,{0}위,Rank {0},{0}位,第{0}名
+Msg_RankRange,{0}~{1}위,Rank {0}~{1},{0}~{1}位,第{0}~{1}名
+Name_BossChallengeLabel,BOSS CHALLENGE,BOSS CHALLENGE,BOSS CHALLENGE,BOSS CHALLENGE
+Msg_BossChallenge,보스 도전,Boss Challenge,ボス挑戦,首領挑戰
+Msg_TimeLimitDesc,{0}  ·  제한 시간 {1}초,{0}  ·  Time Limit {1}s,{0}  ·  制限時間 {1}秒,{0}  ·  限時 {1}秒
+Name_StageClearLabel,STAGE CLEAR,STAGE CLEAR,STAGE CLEAR,STAGE CLEAR
+Msg_StageClear,스테이지 클리어,Stage Clear,ステージクリア,關卡通關
+Msg_StageClearDesc,{0}  ▶  {1},{0}  ▶  {1},{0}  ▶  {1},{0}  ▶  {1}
+Name_RewardLabel,REWARD,REWARD,REWARD,REWARD
+Msg_RewardGet,보상 획득,Rewards,報酬獲得,獲得獎勵
+Name_NextStage,다음 스테이지,Next Stage,次のステージ,下一關
+Msg_StageResultHint,화면을 터치하면 닫힙니다  ·  3초 후 다음 스테이지,Tap to close  ·  Next stage in 3s,タップで閉じる  ·  3秒後に次のステージ,點擊關閉  ·  3秒後前往下一關
+Monster_Name_1,악마 돼지,Demon Pig,デーモンピッグ,惡魔豬
+Monster_Name_2,돼지 군주,Pig Lord,ピッグロード,豬王
+Monster_Name_3,시련의 석상,Trial Statue,試練の石像,試煉石像
+Monster_Name_4,오크 도살자,Orc Butcher,オークの屠殺者,獸人屠夫
+Monster_Name_5,해골 투구 오크,Skull Helm Orc,髑髏兜のオーク,骷髏盔獸人
+Monster_Name_6,철벽 오크 대장,Ironwall Orc Captain,鉄壁のオーク隊長,鐵壁獸人隊長
+Monster_Name_7,멧돼지 군주,Boar Warlord,猪の軍主,野豬軍主
+Monster_Name_8,악마 염소 창병,Demon Goat Spearman,デーモンゴートの槍兵,惡魔山羊槍兵
+Name_DungeonLabel,DUNGEON,DUNGEON,DUNGEON,DUNGEON
+Name_DungeonClearLabel,DUNGEON CLEAR,DUNGEON CLEAR,DUNGEON CLEAR,DUNGEON CLEAR
+Name_DungeonFailLabel,DUNGEON FAILED,DUNGEON FAILED,DUNGEON FAILED,DUNGEON FAILED
+Msg_DungeonFail,도전 실패,Failed,挑戦失敗,挑戰失敗
+Msg_DungeonTicketKept,입장권은 소모되지 않았습니다,Your ticket was not used,チケットは消費されていません,入場券未消耗
+Msg_DungeonTicket,입장권 {0},Tickets {0},チケット {0},入場券 {0}
+Name_FirstClear,최초,First,初回,首次
+Name_Leave,나가기,Leave,退出,離開
+Name_NextStep,다음 단계,Next Step,次の段階,下一階段
+Name_Retry,재도전,Retry,再挑戦,重新挑戰
+Msg_DungeonAutoNext,{0}초 후 다음 단계 자동 도전,Next step in {0}s,{0}秒後に次の段階へ自動挑戦,{0}秒後自動挑戰下一階段
+Msg_DungeonAutoLeave,{0}초 후 자동으로 나갑니다,Leaving in {0}s,{0}秒後に自動で退出します,{0}秒後自動離開
+Name_AutoChallenge,자동 도전,Auto Challenge,自動挑戦,自動挑戰
+Msg_AutoChallengeDesc,선택한 던전을 입장권이 있는 동안 차례로 도전합니다,Challenges the selected dungeons in order while you have tickets,選択したダンジョンにチケットがある間、順番に挑戦します,在擁有入場券期間依序挑戰所選地城
+Name_AutoChallengeStart,자동 도전 시작,Start Auto Challenge,自動挑戦開始,開始自動挑戰
+Msg_NoAutoChallengeDungeon,도전할 수 있는 던전이 없습니다,No dungeon to challenge,挑戦できるダンジョンがありません,沒有可挑戰的地城
+Msg_AutoChallengeContinue,{0}초 후 자동 도전 계속,Auto challenge continues in {0}s,{0}秒後に自動挑戦を続けます,{0}秒後繼續自動挑戰
+Msg_AutoChallengeOff,선택 안 함,Off,選択なし,未選擇
+Msg_AutoChallengeFrom,{0}단계부터,From step {0},{0}段階から,從第{0}階段開始
+Msg_AutoChallengeNoTicket,입장권 부족 · 건너뜀,No tickets · Skipped,チケット不足 · スキップ,入場券不足 · 略過
+Msg_AutoChallengeNoStep,도전할 단계 없음 · 건너뜀,No step left · Skipped,挑戦できる段階なし · スキップ,無可挑戰階段 · 略過
+Msg_AutoChallengeSummary,도전 {0}곳 · 입장권 최대 {1}장 사용,{0} dungeons · Up to {1} tickets,{0}か所に挑戦 · チケット最大{1}枚使用,挑戰{0}處 · 最多使用{1}張入場券
+Msg_AutoChallengeFree,입장권 없음,No ticket,チケット不要,無需入場券
+Name_StageMove,스테이지 이동,Stage Move,ステージ移動,關卡移動
+Msg_StageCurrent,현재 {0},Current {0},現在 {0},目前 {0}
+Msg_StageBest,최고 {0},Best {0},最高 {0},最高 {0}
+Msg_WorldLabel,WORLD {0},WORLD {0},WORLD {0},WORLD {0}
+Name_KillReward,처치 보상,Kill Reward,討伐報酬,擊殺獎勵
+Msg_PerKill,1마리당,Per kill,1体あたり,每隻
+Msg_FirstClearReward,최초 클리어 {0},First Clear {0},初回クリア {0},首次通關 {0}
+Name_Received,받음,Received,受取済み,已領取
+Name_Monster,몬스터,Monsters,モンスター,怪物
+Name_MonsterNormal,일반,Normal,通常,一般
+Name_MonsterBoss,보스,Boss,ボス,首領
+Msg_MonsterStat,체력 {0}   공격 {1},HP {0}   ATK {1},HP {0}   攻撃 {1},生命 {0}   攻擊 {1}
+Name_MoveToBest,최고 스테이지로,To Best Stage,最高ステージへ,前往最高關卡
+Name_Move,이동,Move,移動,移動
+Msg_CannotMoveStage,보스 도전·던전 중에는 이동할 수 없습니다,Can't move during a boss challenge or dungeon,ボス挑戦・ダンジョン中は移動できません,首領挑戰或地城中無法移動
+Msg_CannotInContent,보스 도전·컨텐츠 진행 중에는 할 수 없습니다,Not available during a boss challenge or content,ボス挑戦・コンテンツ中は利用できません,首領挑戰或進行內容時無法使用
+Msg_FirstStage,첫 스테이지입니다,This is the first stage,最初のステージです,這是第一個關卡
+Msg_StageMoveLimit,최고 스테이지까지만 이동할 수 있습니다,You can only move up to your best stage,最高ステージまでしか移動できません,最多只能移動到最高關卡
+Msg_AlreadyCurStage,이미 진행 중인 스테이지입니다,You are already on this stage,すでに進行中のステージです,已在此關卡中
+Msg_MaxLevel,최대 레벨입니다,Already at max level,最大レベルです,已達最高等級
+Msg_NotEnoughGold,골드가 부족합니다,Not enough gold,ゴールドが不足しています,金幣不足
+Msg_NotEnoughExp,경험치가 부족합니다,Not enough EXP,経験値が不足しています,經驗值不足
+Msg_NotEnoughStatPoint,스탯 포인트가 부족합니다,Not enough stat points,ステータスポイントが不足しています,屬性點不足
+Msg_NoStatPointToReset,초기화할 스탯이 없습니다,No stats to reset,初期化するステータスがありません,沒有可重置的屬性
+Msg_JobAdvanceCondition,시련 던전 {0}단계를 클리어해야 합니다,Clear Trial stage {0} first,試練ダンジョン{0}段階をクリアする必要があります,需通關試煉地城第{0}階段
+Msg_NotEnoughRelicPiece,유물 조각이 부족합니다,Not enough relic pieces,遺物のかけらが不足しています,遺物碎片不足
+Msg_NoRelicToEnhance,강화할 수 있는 유물이 없습니다,No relic to enhance,強化できる遺物がありません,沒有可強化的遺物
+Msg_NotEnoughSummonCost,소환 재화가 부족합니다,Not enough to summon,召喚に必要な財貨が不足しています,召喚所需貨幣不足
+Msg_NotEnoughTicket,입장권이 부족합니다,Not enough tickets,入場券が不足しています,入場券不足
+Msg_NoSweepStep,클리어한 단계가 없습니다,No cleared step to sweep,クリアした段階がありません,沒有已通關的階段
+Msg_SelectCharacter,캐릭터를 선택하세요,Select a character,キャラクターを選択してください,請選擇角色
+Name_StageButton,스테이지,Stage,ステージ,關卡
+Name_AutoOn,연속 ON,Auto ON,連続 ON,連續 ON
+Name_AutoOff,연속 OFF,Auto OFF,連続 OFF,連續 OFF
+Job_Title_0,떠돌이 검,Wandering Blade,流浪の剣,流浪之劍
+Job_Title_1,강철의 맹세,Oath of Steel,鋼の誓い,鋼鐵誓言
+Job_Title_2,어둠의 신참,Novice of Darkness,闇の新参,黑暗新兵
+Job_Title_3,그림자의 왕,King of Shadows,影の王,暗影之王
+Job_Title_4,죽음을 거느린 자,Commander of Death,死を従える者,統御死亡者
+Job_Title_5,심연을 걷는 자,Abyss Walker,深淵を歩む者,行走深淵者
+Job_Title_6,용의 심연,Abyss of the Dragon,竜の深淵,龍之深淵
+Summon_Name_1,해골 병사,Skeleton Soldier,スケルトン兵,骷髏士兵
+Summon_Name_2,해골 방패병,Skeleton Shieldbearer,スケルトン盾兵,骷髏盾兵
+Summon_Name_3,해골 궁수,Skeleton Archer,スケルトン弓兵,骷髏弓兵
+Summon_Name_5,해골 창병,Skeleton Halberdier,スケルトン槍兵,骷髏戟兵
+Summon_Name_6,사신,Reaper,死神,死神
+Summon_Name_7,뼈 골렘,Bone Golem,骨のゴーレム,骸骨魔像
+Summon_Name_8,뼈 드레이크,Bone Drake,骨のドレイク,骸骨龍獸
+Name_JobRewards,전직하면 얻는 것,Advance Rewards,転職で得るもの,轉職獲得
+Name_Title,칭호,Title,称号,稱號
+Name_Frame,테두리,Frame,フレーム,邊框
+Name_SummonCharacter,소환수,Summon,召喚獣,召喚獸
+Name_Look,외형,Look,外見,外觀
+Msg_JobFrame,{0}차 테두리,Tier {0} Frame,{0}次フレーム,第{0}次邊框
+Name_Dungeon,던전,Dungeon,ダンジョン,地城
+Name_NextTier,NEXT TIER,NEXT TIER,NEXT TIER,NEXT TIER
+Msg_TrialProgress,시련 {0} / {1} 단계,Trial {0} / {1},試練 {0} / {1} 段階,試煉 {0} / {1} 階段
+Msg_TrialRemain,{0}단계 남음,{0} steps left,残り{0}段階,剩餘{0}階段
+Name_NextTrial,다음 시련,Next Trial,次の試練,下一個試煉
+Msg_TrialGuardian,{0}단계 수호자,Step {0} Guardian,{0}段階の守護者,第{0}階段守護者
+Msg_TrialInfo,권장 스테이지 {0}  ·  제한 시간 {1}초,Recommended {0}  ·  {1}s limit,推奨ステージ {0}  ·  制限時間 {1}秒,建議關卡 {0}  ·  限時 {1}秒
+Msg_AllTrialsCleared,모든 시련을 클리어했습니다,All trials cleared,すべての試練をクリアしました,已通關所有試煉
+Msg_SleepTime,절전 시간  {0},Sleep Time  {0},省電力時間  {0},省電時間  {0}
+Msg_SleepDate,{0}월 {1}일,{0}/{1},{0}月{1}日,{0}月{1}日
+Msg_KillCount,처치 {0},Kills {0},討伐 {0},擊殺 {0}
+Msg_HoldToWake,길게 눌러 절전 해제,Hold to wake,長押しで解除,長按解除省電
+Name_ScreenOff,화면 끄기,Screen Off,画面オフ,關閉畫面
+Name_ScreenOn,화면 켜기,Screen On,画面オン,開啟畫面
+Name_MyInfo,내 정보,My Info,マイ情報,我的資訊
+Name_Info,정보,Info,情報,資訊
+Msg_BaseStat,기본 {0},Base {0},基本{0},基礎{0}
+Name_DefaultTitle,기본 칭호,Default Title,基本称号,基本稱號
+Msg_NotOwnedTitle,얻지 못한 칭호입니다,You don't have this title yet,未獲得の称号です,尚未獲得此稱號
+Name_EquipItems,장착 장비,Equipped Gear,装備中,已裝備
+Msg_TitleInfo,칭호는 전직하면 얻습니다. 장착한 칭호가 이름 아래에 표시됩니다.,Titles come with job advancement. The equipped title shows under your name.,称号は転職で獲得します。装備した称号が名前の下に表示されます。,轉職即可獲得稱號，裝備的稱號會顯示在名稱下方。
+Equip_Name_11011,낡은 장검,Worn Longsword,古びたロングソード,破舊長劍
+Equip_Name_11012,낡은 대검,Worn Greatsword,古びた大剣,破舊大劍
+Equip_Name_11013,낡은 전투 도끼,Worn Battle Axe,古びたバトルアックス,破舊戰斧
+Equip_Name_11014,낡은 낫,Worn Scythe,古びた大鎌,破舊鐮刀
+Equip_Name_11021,강철 장검,Steel Longsword,鋼鉄のロングソード,鋼鐵長劍
+Equip_Name_11022,강철 대검,Steel Greatsword,鋼鉄の大剣,鋼鐵大劍
+Equip_Name_11023,강철 전투 도끼,Steel Battle Axe,鋼鉄のバトルアックス,鋼鐵戰斧
+Equip_Name_11024,강철 낫,Steel Scythe,鋼鉄の大鎌,鋼鐵鐮刀
+Equip_Name_11031,푸른 강철 장검,Bluesteel Longsword,蒼鋼のロングソード,蒼鋼長劍
+Equip_Name_11032,푸른 강철 대검,Bluesteel Greatsword,蒼鋼の大剣,蒼鋼大劍
+Equip_Name_11033,푸른 강철 전투 도끼,Bluesteel Battle Axe,蒼鋼のバトルアックス,蒼鋼戰斧
+Equip_Name_11034,푸른 강철 낫,Bluesteel Scythe,蒼鋼の大鎌,蒼鋼鐮刀
+Equip_Name_11041,심연의 장검,Abyssal Longsword,深淵のロングソード,深淵長劍
+Equip_Name_11042,심연의 대검,Abyssal Greatsword,深淵の大剣,深淵大劍
+Equip_Name_11043,심연의 전투 도끼,Abyssal Battle Axe,深淵のバトルアックス,深淵戰斧
+Equip_Name_11044,심연의 낫,Abyssal Scythe,深淵の大鎌,深淵鐮刀
+Equip_Name_11051,핏빛 장검,Crimson Longsword,血染めのロングソード,血染長劍
+Equip_Name_11052,핏빛 대검,Crimson Greatsword,血染めの大剣,血染大劍
+Equip_Name_11053,핏빛 전투 도끼,Crimson Battle Axe,血染めのバトルアックス,血染戰斧
+Equip_Name_11054,핏빛 낫,Crimson Scythe,血染めの大鎌,血染鐮刀
+Equip_Name_11061,초월자의 장검,Transcendent Longsword,超越者のロングソード,超越者長劍
+Equip_Name_11062,초월자의 대검,Transcendent Greatsword,超越者の大剣,超越者大劍
+Equip_Name_11063,초월자의 전투 도끼,Transcendent Battle Axe,超越者のバトルアックス,超越者戰斧
+Equip_Name_11064,초월자의 낫,Transcendent Scythe,超越者の大鎌,超越者鐮刀
+Equip_Name_12011,낡은 판금 갑옷,Worn Plate Armor,古びたプレートアーマー,破舊板甲
+Equip_Name_12012,낡은 사슬 갑옷,Worn Chainmail,古びたチェインメイル,破舊鎖子甲
+Equip_Name_12013,낡은 비늘 갑옷,Worn Scale Armor,古びたスケイルアーマー,破舊鱗甲
+Equip_Name_12014,낡은 망토 갑옷,Worn Cloaked Armor,古びたマント鎧,破舊披風甲
+Equip_Name_12021,강철 판금 갑옷,Steel Plate Armor,鋼鉄のプレートアーマー,鋼鐵板甲
+Equip_Name_12022,강철 사슬 갑옷,Steel Chainmail,鋼鉄のチェインメイル,鋼鐵鎖子甲
+Equip_Name_12023,강철 비늘 갑옷,Steel Scale Armor,鋼鉄のスケイルアーマー,鋼鐵鱗甲
+Equip_Name_12024,강철 망토 갑옷,Steel Cloaked Armor,鋼鉄のマント鎧,鋼鐵披風甲
+Equip_Name_12031,푸른 강철 판금 갑옷,Bluesteel Plate Armor,蒼鋼のプレートアーマー,蒼鋼板甲
+Equip_Name_12032,푸른 강철 사슬 갑옷,Bluesteel Chainmail,蒼鋼のチェインメイル,蒼鋼鎖子甲
+Equip_Name_12033,푸른 강철 비늘 갑옷,Bluesteel Scale Armor,蒼鋼のスケイルアーマー,蒼鋼鱗甲
+Equip_Name_12034,푸른 강철 망토 갑옷,Bluesteel Cloaked Armor,蒼鋼のマント鎧,蒼鋼披風甲
+Equip_Name_12041,심연의 판금 갑옷,Abyssal Plate Armor,深淵のプレートアーマー,深淵板甲
+Equip_Name_12042,심연의 사슬 갑옷,Abyssal Chainmail,深淵のチェインメイル,深淵鎖子甲
+Equip_Name_12043,심연의 비늘 갑옷,Abyssal Scale Armor,深淵のスケイルアーマー,深淵鱗甲
+Equip_Name_12044,심연의 망토 갑옷,Abyssal Cloaked Armor,深淵のマント鎧,深淵披風甲
+Equip_Name_12051,핏빛 판금 갑옷,Crimson Plate Armor,血染めのプレートアーマー,血染板甲
+Equip_Name_12052,핏빛 사슬 갑옷,Crimson Chainmail,血染めのチェインメイル,血染鎖子甲
+Equip_Name_12053,핏빛 비늘 갑옷,Crimson Scale Armor,血染めのスケイルアーマー,血染鱗甲
+Equip_Name_12054,핏빛 망토 갑옷,Crimson Cloaked Armor,血染めのマント鎧,血染披風甲
+Equip_Name_12061,초월자의 판금 갑옷,Transcendent Plate Armor,超越者のプレートアーマー,超越者板甲
+Equip_Name_12062,초월자의 사슬 갑옷,Transcendent Chainmail,超越者のチェインメイル,超越者鎖子甲
+Equip_Name_12063,초월자의 비늘 갑옷,Transcendent Scale Armor,超越者のスケイルアーマー,超越者鱗甲
+Equip_Name_12064,초월자의 망토 갑옷,Transcendent Cloaked Armor,超越者のマント鎧,超越者披風甲
+Equip_Name_13011,낡은 전신 투구,Worn Great Helm,古びたグレートヘルム,破舊全罩盔
+Equip_Name_13012,낡은 뿔 투구,Worn Horned Helm,古びた角兜,破舊角盔
+Equip_Name_13013,낡은 두건 투구,Worn Hooded Helm,古びたフードヘルム,破舊兜帽盔
+Equip_Name_13014,낡은 왕관 투구,Worn Crowned Helm,古びた冠兜,破舊冠盔
+Equip_Name_13021,강철 전신 투구,Steel Great Helm,鋼鉄のグレートヘルム,鋼鐵全罩盔
+Equip_Name_13022,강철 뿔 투구,Steel Horned Helm,鋼鉄の角兜,鋼鐵角盔
+Equip_Name_13023,강철 두건 투구,Steel Hooded Helm,鋼鉄のフードヘルム,鋼鐵兜帽盔
+Equip_Name_13024,강철 왕관 투구,Steel Crowned Helm,鋼鉄の冠兜,鋼鐵冠盔
+Equip_Name_13031,푸른 강철 전신 투구,Bluesteel Great Helm,蒼鋼のグレートヘルム,蒼鋼全罩盔
+Equip_Name_13032,푸른 강철 뿔 투구,Bluesteel Horned Helm,蒼鋼の角兜,蒼鋼角盔
+Equip_Name_13033,푸른 강철 두건 투구,Bluesteel Hooded Helm,蒼鋼のフードヘルム,蒼鋼兜帽盔
+Equip_Name_13034,푸른 강철 왕관 투구,Bluesteel Crowned Helm,蒼鋼の冠兜,蒼鋼冠盔
+Equip_Name_13041,심연의 전신 투구,Abyssal Great Helm,深淵のグレートヘルム,深淵全罩盔
+Equip_Name_13042,심연의 뿔 투구,Abyssal Horned Helm,深淵の角兜,深淵角盔
+Equip_Name_13043,심연의 두건 투구,Abyssal Hooded Helm,深淵のフードヘルム,深淵兜帽盔
+Equip_Name_13044,심연의 왕관 투구,Abyssal Crowned Helm,深淵の冠兜,深淵冠盔
+Equip_Name_13051,핏빛 전신 투구,Crimson Great Helm,血染めのグレートヘルム,血染全罩盔
+Equip_Name_13052,핏빛 뿔 투구,Crimson Horned Helm,血染めの角兜,血染角盔
+Equip_Name_13053,핏빛 두건 투구,Crimson Hooded Helm,血染めのフードヘルム,血染兜帽盔
+Equip_Name_13054,핏빛 왕관 투구,Crimson Crowned Helm,血染めの冠兜,血染冠盔
+Equip_Name_13061,초월자의 전신 투구,Transcendent Great Helm,超越者のグレートヘルム,超越者全罩盔
+Equip_Name_13062,초월자의 뿔 투구,Transcendent Horned Helm,超越者の角兜,超越者角盔
+Equip_Name_13063,초월자의 두건 투구,Transcendent Hooded Helm,超越者のフードヘルム,超越者兜帽盔
+Equip_Name_13064,초월자의 왕관 투구,Transcendent Crowned Helm,超越者の冠兜,超越者冠盔
+Equip_Name_14011,낡은 건틀릿,Worn Gauntlets,古びたガントレット,破舊鐵手套
+Equip_Name_14012,낡은 가죽 장갑,Worn Leather Gloves,古びた革手袋,破舊皮手套
+Equip_Name_14013,낡은 발톱 장갑,Worn Claw Gloves,古びた鉤爪手甲,破舊爪手甲
+Equip_Name_14014,낡은 사슬 장갑,Worn Chain Gloves,古びた鎖手袋,破舊鎖手套
+Equip_Name_14021,강철 건틀릿,Steel Gauntlets,鋼鉄のガントレット,鋼鐵鐵手套
+Equip_Name_14022,강철 가죽 장갑,Steel Leather Gloves,鋼鉄の革手袋,鋼鐵皮手套
+Equip_Name_14023,강철 발톱 장갑,Steel Claw Gloves,鋼鉄の鉤爪手甲,鋼鐵爪手甲
+Equip_Name_14024,강철 사슬 장갑,Steel Chain Gloves,鋼鉄の鎖手袋,鋼鐵鎖手套
+Equip_Name_14031,푸른 강철 건틀릿,Bluesteel Gauntlets,蒼鋼のガントレット,蒼鋼鐵手套
+Equip_Name_14032,푸른 강철 가죽 장갑,Bluesteel Leather Gloves,蒼鋼の革手袋,蒼鋼皮手套
+Equip_Name_14033,푸른 강철 발톱 장갑,Bluesteel Claw Gloves,蒼鋼の鉤爪手甲,蒼鋼爪手甲
+Equip_Name_14034,푸른 강철 사슬 장갑,Bluesteel Chain Gloves,蒼鋼の鎖手袋,蒼鋼鎖手套
+Equip_Name_14041,심연의 건틀릿,Abyssal Gauntlets,深淵のガントレット,深淵鐵手套
+Equip_Name_14042,심연의 가죽 장갑,Abyssal Leather Gloves,深淵の革手袋,深淵皮手套
+Equip_Name_14043,심연의 발톱 장갑,Abyssal Claw Gloves,深淵の鉤爪手甲,深淵爪手甲
+Equip_Name_14044,심연의 사슬 장갑,Abyssal Chain Gloves,深淵の鎖手袋,深淵鎖手套
+Equip_Name_14051,핏빛 건틀릿,Crimson Gauntlets,血染めのガントレット,血染鐵手套
+Equip_Name_14052,핏빛 가죽 장갑,Crimson Leather Gloves,血染めの革手袋,血染皮手套
+Equip_Name_14053,핏빛 발톱 장갑,Crimson Claw Gloves,血染めの鉤爪手甲,血染爪手甲
+Equip_Name_14054,핏빛 사슬 장갑,Crimson Chain Gloves,血染めの鎖手袋,血染鎖手套
+Equip_Name_14061,초월자의 건틀릿,Transcendent Gauntlets,超越者のガントレット,超越者鐵手套
+Equip_Name_14062,초월자의 가죽 장갑,Transcendent Leather Gloves,超越者の革手袋,超越者皮手套
+Equip_Name_14063,초월자의 발톱 장갑,Transcendent Claw Gloves,超越者の鉤爪手甲,超越者爪手甲
+Equip_Name_14064,초월자의 사슬 장갑,Transcendent Chain Gloves,超越者の鎖手袋,超越者鎖手套
+Equip_Name_15011,낡은 각반,Worn Greaves,古びたグリーヴ,破舊脛甲
+Equip_Name_15012,낡은 장화,Worn Boots,古びたブーツ,破舊長靴
+Equip_Name_15013,낡은 철갑 부츠,Worn Sabatons,古びたサバトン,破舊鐵靴
+Equip_Name_15014,낡은 박차 부츠,Worn Spurred Boots,古びた拍車ブーツ,破舊馬刺靴
+Equip_Name_15021,강철 각반,Steel Greaves,鋼鉄のグリーヴ,鋼鐵脛甲
+Equip_Name_15022,강철 장화,Steel Boots,鋼鉄のブーツ,鋼鐵長靴
+Equip_Name_15023,강철 철갑 부츠,Steel Sabatons,鋼鉄のサバトン,鋼鐵鐵靴
+Equip_Name_15024,강철 박차 부츠,Steel Spurred Boots,鋼鉄の拍車ブーツ,鋼鐵馬刺靴
+Equip_Name_15031,푸른 강철 각반,Bluesteel Greaves,蒼鋼のグリーヴ,蒼鋼脛甲
+Equip_Name_15032,푸른 강철 장화,Bluesteel Boots,蒼鋼のブーツ,蒼鋼長靴
+Equip_Name_15033,푸른 강철 철갑 부츠,Bluesteel Sabatons,蒼鋼のサバトン,蒼鋼鐵靴
+Equip_Name_15034,푸른 강철 박차 부츠,Bluesteel Spurred Boots,蒼鋼の拍車ブーツ,蒼鋼馬刺靴
+Equip_Name_15041,심연의 각반,Abyssal Greaves,深淵のグリーヴ,深淵脛甲
+Equip_Name_15042,심연의 장화,Abyssal Boots,深淵のブーツ,深淵長靴
+Equip_Name_15043,심연의 철갑 부츠,Abyssal Sabatons,深淵のサバトン,深淵鐵靴
+Equip_Name_15044,심연의 박차 부츠,Abyssal Spurred Boots,深淵の拍車ブーツ,深淵馬刺靴
+Equip_Name_15051,핏빛 각반,Crimson Greaves,血染めのグリーヴ,血染脛甲
+Equip_Name_15052,핏빛 장화,Crimson Boots,血染めのブーツ,血染長靴
+Equip_Name_15053,핏빛 철갑 부츠,Crimson Sabatons,血染めのサバトン,血染鐵靴
+Equip_Name_15054,핏빛 박차 부츠,Crimson Spurred Boots,血染めの拍車ブーツ,血染馬刺靴
+Equip_Name_15061,초월자의 각반,Transcendent Greaves,超越者のグリーヴ,超越者脛甲
+Equip_Name_15062,초월자의 장화,Transcendent Boots,超越者のブーツ,超越者長靴
+Equip_Name_15063,초월자의 철갑 부츠,Transcendent Sabatons,超越者のサバトン,超越者鐵靴
+Equip_Name_15064,초월자의 박차 부츠,Transcendent Spurred Boots,超越者の拍車ブーツ,超越者馬刺靴
+Name_EquipType_1,무기,Weapon,武器,武器
+Name_EquipType_2,갑옷,Armor,鎧,鎧甲
+Name_EquipType_3,투구,Helmet,兜,頭盔
+Name_EquipType_4,장갑,Gloves,グローブ,手套
+Name_EquipType_5,신발,Boots,ブーツ,鞋子
+Name_EquipGrade_1,일반,Common,ノーマル,普通
+Name_EquipGrade_2,고급,Uncommon,アンコモン,高級
+Name_EquipGrade_3,희귀,Rare,レア,稀有
+Name_EquipGrade_4,영웅,Epic,エピック,英雄
+Name_EquipGrade_5,신화,Mythic,ミシック,神話
+Name_EquipGrade_6,초월,Transcendent,超越,超越
+Name_EquipEffect,장착 효과,Equip Effect,装備効果,裝備效果
+Name_HaveEffect,보유 효과,Owned Effect,所持効果,持有效果
+Name_MergeAll,일괄 합성,Merge All,一括合成,全部合成
+Name_AutoEquip,자동 장착,Auto Equip,自動装備,自動裝備
+Name_Equipped,장착 중,Equipped,装備中,裝備中
+Msg_MergeCount,합성  {0}/{1},Merge  {0}/{1},合成  {0}/{1},合成  {0}/{1}
+Msg_NotOwnedEquip,보유하지 않은 장비입니다,You don't own this equipment,所持していない装備です,尚未持有此裝備
+Msg_NotEnoughMerge,합성할 장비가 부족합니다,Not enough to merge,合成する装備が不足しています,合成所需裝備不足
+Msg_CannotMerge,더 이상 합성할 수 없습니다,Cannot merge any further,これ以上合成できません,無法再合成
+Msg_NotEnoughEquipStone,장비석이 부족합니다,Not enough equipment stones,装備石が不足しています,裝備石不足
+Msg_AlreadyEquipped,이미 장착한 장비입니다,Already equipped,すでに装備しています,已裝備
+Msg_NothingToMerge,합성할 장비가 없습니다,Nothing to merge,合成できる装備がありません,沒有可合成的裝備
+Msg_NothingToEquip,더 좋은 장비가 없습니다,No better equipment,より良い装備がありません,沒有更好的裝備
+Msg_NoHaveEffect,보유한 장비가 없습니다,No equipment owned,所持している装備がありません,沒有持有的裝備
+Msg_SummonTitle,{0} 소환,{0} Summon,{0}召喚,{0}召喚
+Shop_Name_1001,성장 패키지,Growth Package,成長パッケージ,成長禮包
+Shop_Name_1002,초보자 패키지,Starter Package,初心者パッケージ,新手禮包
+Shop_Name_1003,주간 장비 패키지,Weekly Gear Package,週間装備パッケージ,每週裝備禮包
+Name_Goods,재화,Goods,通貨,貨幣
+Name_General,일반,General,一般,一般
+Name_Limited,한정,Limited,限定,限定
+Name_PaidGoods,유료 재화,Premium,有料通貨,付費貨幣
+Name_Ads,광고,Ads,広告,廣告
+Name_WatchAd,광고 보기,Watch Ad,広告を見る,觀看廣告
+Msg_RewardKinds,구성품 {0}종,{0} items,{0}種,{0}種
+Msg_ResetRemainDay,초기화까지 {0}일 {1},Resets in {0}d {1},リセットまで {0}日 {1},距離重置 {0}天 {1}
+Shop_Name_1004,전직 기념 패키지,Advancement Package,転職記念パッケージ,轉職紀念禮包
+Shop_Name_1005,주간 스킬 패키지,Weekly Skill Package,週間スキルパッケージ,每週技能禮包
+Shop_Name_1006,주간 소환 패키지,Weekly Summon Package,週間召喚パッケージ,每週召喚禮包
+Goods_Name_5,마일리지,Mileage,マイレージ,里程
+Goods_Name_100,레드 다이아,Red Diamond,レッドダイヤ,紅鑽
+Name_Package,패키지,Packages,パッケージ,禮包
+Msg_CashPrice,{0}원,₩{0},₩{0},₩{0}
+Msg_LimitOnce,한정 {0}/{1},Limited {0}/{1},限定 {0}/{1},限定 {0}/{1}
+Msg_LimitDaily,매일 {0}/{1},Daily {0}/{1},毎日 {0}/{1},每日 {0}/{1}
+Msg_LimitWeekly,매주 {0}/{1},Weekly {0}/{1},毎週 {0}/{1},每週 {0}/{1}
+Msg_ResetRemain,초기화까지 {0},Resets in {0},リセットまで {0},距離重置 {0}
+Name_SoldOut,매진,Sold Out,売り切れ,售罄
+Msg_SoldOut,구매 한도를 모두 사용했습니다,Purchase limit reached,購入上限に達しました,已達購買上限
+Msg_NotEnoughCost,재화가 부족합니다,Not enough currency,通貨が不足しています,貨幣不足
+Name_Buy,구매,Buy,購入,購買
+Goods_Name_1,골드,Gold,ゴールド,金幣
+Goods_Name_2,경험치,EXP,経験値,經驗值
+Goods_Name_3,보석,Jewel,宝石,寶石
+Name_Pass,패스,Pass,パス,通行證
+Name_Daily,일일,Daily,デイリー,每日
+Name_Weekly,주간,Weekly,ウィークリー,每週
+Name_Repeat,반복,Repeat,リピート,重複
+Name_ClearBonus,완료 보상,Completion Reward,達成報酬,完成獎勵
+Msg_MissionCount,{0}개,{0},{0}個,{0}個
+Msg_DayTime,{0}일 {1},{0}d {1},{0}日 {1},{0}天 {1}
+Msg_NothingToClaim,받을 보상이 없습니다,Nothing to claim,受け取れる報酬がありません,沒有可領取的獎勵
+Msg_NotYetClaim,아직 받을 수 없습니다,Not yet available,まだ受け取れません,尚無法領取
+Name_InProgress,진행 중,In Progress,進行中,進行中
+Name_Done,완료,Done,完了,完成
+Name_Free,무료,Free,無料,免費
+Name_Premium,프리미엄,Premium,プレミアム,高級
+Name_PremiumBuy,프리미엄 구매,Buy Premium,プレミアム購入,購買高級
+Name_PremiumOn,프리미엄 사용 중,Premium Active,プレミアム有効,高級已啟用
+Msg_PremiumInfo,프리미엄을 사면 지난 단계 보상도 받을 수 있습니다,Premium also unlocks past steps' rewards,プレミアムなら過去の段階の報酬も受け取れます,購買高級也可領取先前階段的獎勵
+Name_ClaimAll,모두 받기,Claim All,一括受取,全部領取
+Name_Pass_1,스테이지 패스,Stage Pass,ステージパス,關卡通行證
+Name_Pass_2,레벨 패스,Level Pass,レベルパス,等級通行證
+Name_Pass_3,일일 접속 패스,Daily Login Pass,デイリーログインパス,每日登入通行證
+Name_PassTab_1,스테이지,Stage,ステージ,關卡
+Name_PassTab_2,레벨,Level,レベル,等級
+Name_PassTab_3,일일 접속,Daily Login,デイリーログイン,每日登入
+Msg_PassProgress_1,최고 스테이지 {0},Best stage {0},最高ステージ {0},最高關卡 {0}
+Msg_PassProgress_2,현재 레벨 {0},Level {0},現在のレベル {0},目前等級 {0}
+Msg_PassProgress_3,누적 접속 {0},Logged in {0},累計ログイン {0},累計登入 {0}
+Msg_LoginDay,{0}일,Day {0},{0}日,{0}天
+Mission_Name_1001,접속하기,Log in,ログインする,登入遊戲
+Mission_Name_1002,몬스터 {0}마리 처치,Defeat {0} monsters,モンスターを{0}体討伐,擊敗{0}隻怪物
+Mission_Name_1003,보스 {0}회 처치,Defeat a boss {0} times,ボスを{0}回討伐,擊敗首領{0}次
+Mission_Name_1004,장비 소환 {0}회,Summon gear {0} times,装備召喚{0}回,召喚裝備{0}次
+Mission_Name_1005,던전 {0}회 입장,Enter dungeons {0} times,ダンジョンに{0}回入場,進入地城{0}次
+Mission_Name_1006,골드 강화 {0}회,Gold upgrade {0} times,ゴールド強化{0}回,金幣強化{0}次
+Mission_Name_1011,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_1012,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_1013,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_2001,{0}일 접속,Log in {0} days,{0}日ログイン,登入{0}天
+Mission_Name_2002,몬스터 {0}마리 처치,Defeat {0} monsters,モンスターを{0}体討伐,擊敗{0}隻怪物
+Mission_Name_2003,보스 {0}회 처치,Defeat a boss {0} times,ボスを{0}回討伐,擊敗首領{0}次
+Mission_Name_2004,장비 소환 {0}회,Summon gear {0} times,装備召喚{0}回,召喚裝備{0}次
+Mission_Name_2005,골드 강화 {0}회,Gold upgrade {0} times,ゴールド強化{0}回,金幣強化{0}次
+Mission_Name_2011,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_2012,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_2013,미션 {0}개 완료,Complete {0} missions,ミッションを{0}個達成,完成{0}個任務
+Mission_Name_3001,몬스터 {0}마리 처치,Defeat {0} monsters,モンスターを{0}体討伐,擊敗{0}隻怪物
+Mission_Name_3002,보스 {0}회 처치,Defeat a boss {0} times,ボスを{0}回討伐,擊敗首領{0}次
+Mission_Name_3003,장비 소환 {0}회,Summon gear {0} times,装備召喚{0}回,召喚裝備{0}次
+Name_Chat,채팅,Chat,チャット,聊天
+Name_ChatAll,전체,All,全体,全部
+Name_ChatGuild,길드,Guild,ギルド,公會
+Name_ChatSystem,시스템,System,システム,系統
+Name_Whisper,귓속말,Whisper,ささやき,密語
+Name_Profile,프로필 보기,Profile,プロフィール,查看資料
+Name_Block,차단,Block,ブロック,封鎖
+Name_Report,신고,Report,通報,檢舉
+Msg_ChatInput,메시지를 입력하세요,Enter a message,メッセージを入力,輸入訊息
+Msg_ChatSpam,도배 방지 : 3초에 한 번,Anti-spam : once per 3 s,連投防止：3秒に1回,防洗版：每3秒一次
+Msg_ChatCooldown,잠시 후 다시 보낼 수 있습니다,Please wait a moment,少し待ってから送信できます,請稍後再傳送
+Msg_ChatConnecting,채팅 서버에 연결 중입니다,Connecting to chat,チャットに接続中です,正在連線聊天
+Msg_ChatBan,채팅이 제한되었습니다,Chat is restricted,チャットが制限されています,聊天已被限制
+Msg_ChatBlocked,{0}님을 차단했습니다,Blocked {0},{0}さんをブロックしました,已封鎖{0}
+Msg_ChatReported,신고가 접수되었습니다,Report submitted,通報を受け付けました,已提交檢舉
+Msg_ChatNew,새 메시지 {0},{0} new,新着 {0},新訊息 {0}
+Msg_ChatWhisperTo,{0}에게,To {0},{0}へ,給{0}
+Msg_ChatRank,{0}위,#{0},{0}位,第{0}名
+Msg_ChatSummon,[소환] {0}님이 {1} 장비 「{2}」을(를) 획득했습니다!,[Summon] {0} obtained {1} 「{2}」!,[召喚] {0}さんが{1}装備「{2}」を獲得しました！,[召喚] {0}獲得了{1}裝備「{2}」！
+Goods_Name_301,길드 코인,Guild Coin,ギルドコイン,公會幣
+Goods_Menu_Desc_301,길드 활동으로 얻는 코인,Earned from guild activities,ギルド活動で獲得,公會活動獲得
+Goods_Use_Desc_301,길드 상점에서 사용,Used in the guild shop,ギルドショップで使用,用於公會商店
+Name_Guild,길드,Guild,ギルド,公會
+Name_GuildInfo,정보,Info,情報,資訊
+Name_GuildMember,멤버,Members,メンバー,成員
+Name_GuildRank,랭킹,Ranking,ランキング,排行
+Name_GuildBoss,길드 보스,Guild Boss,ギルドボス,公會首領
+Name_GuildSiege,공성전,Siege,攻城戦,攻城戰
+Name_GuildAttend,출석,Check-in,出席,出席
+Name_GuildDonate,기부,Donate,寄付,捐獻
+Name_GuildShop,길드 상점,Guild Shop,ギルドショップ,公會商店
+Name_GuildChat,길드 채팅,Guild Chat,ギルドチャット,公會聊天
+Name_GuildCreate,길드 만들기,Create Guild,ギルド作成,建立公會
+Name_GuildSearch,검색,Search,検索,搜尋
+Name_GuildRecommend,추천 길드,Recommended,おすすめギルド,推薦公會
+Name_GuildRefresh,새로고침,Refresh,更新,重新整理
+Name_GuildJoin,가입,Join,加入,加入
+Name_GuildApply,신청,Apply,申請,申請
+Name_GuildApplied,신청 완료,Applied,申請済み,已申請
+Name_GuildAutoJoin,자유 가입,Open,自由加入,自由加入
+Name_GuildApproveJoin,승인 가입,Approval,承認制,審核加入
+Name_GuildMaster,길드장,Master,マスター,會長
+Name_GuildViceMaster,부길드장,Vice Master,サブマスター,副會長
+Name_GuildManage,관리,Manage,管理,管理
+Name_GuildRequests,가입 신청,Requests,加入申請,加入申請
+Name_GuildLeave,길드 탈퇴,Leave Guild,ギルド脱退,退出公會
+Name_GuildViceSet,부길드장 임명,Make Vice,サブマスター任命,任命副會長
+Name_GuildViceRelease,부길드장 해제,Remove Vice,サブマスター解除,解除副會長
+Name_GuildMasterSet,길드장 위임,Make Master,マスター委任,轉讓會長
+Name_GuildKick,추방,Kick,追放,踢出
+Name_Approve,승인,Approve,承認,同意
+Name_Reject,거절,Reject,拒否,拒絕
+Name_Confirm,확인,OK,確認,確認
+Name_GuildName,길드 이름,Guild Name,ギルド名,公會名稱
+Name_GuildSymbol,상징,Symbol,シンボル,標誌
+Name_GuildColor,색,Color,色,顏色
+Name_GuildJoinType,가입 방식,Join Type,加入方式,加入方式
+Name_GuildFlag,깃발,Flag,旗,旗幟
+Name_GuildDonateGold,골드 기부,Gold Donation,ゴールド寄付,金幣捐獻
+Name_GuildDonateJewel,보석 기부,Jewel Donation,宝石寄付,寶石捐獻
+Msg_GuildJoinDesc,길드에 가입하면 길드 보스 · 공성전에 참여할 수 있어요,Join a guild for Guild Boss and Siege,ギルドに入るとギルドボス・攻城戦に参加できます,加入公會即可參加公會首領與攻城戰
+Msg_GuildSearchHint,길드 이름 검색,Search guild name,ギルド名を検索,搜尋公會名稱
+Msg_GuildListInfo,멤버 {0}/{1} · {2},Members {0}/{1} · {2},メンバー {0}/{1} · {2},成員 {0}/{1} · {2}
+Msg_GuildEmpty,가입할 수 있는 길드가 없어요,No guilds to join,加入できるギルドがありません,沒有可加入的公會
+Msg_GuildNotFound,길드를 찾을 수 없습니다,Guild not found,ギルドが見つかりません,找不到公會
+Msg_GuildFull,인원이 가득 찼습니다,The guild is full,人数が上限です,人數已滿
+Msg_GuildJoined,길드에 가입했습니다,Joined the guild,ギルドに加入しました,已加入公會
+Msg_GuildApplied,가입을 신청했습니다,Applied to join,加入を申請しました,已申請加入
+Msg_GuildInfo,멤버 {0}/{1} · 길드장 {2} · 전투력 {3},Members {0}/{1} · Master {2} · Power {3},メンバー {0}/{1} · マスター {2} · 戦闘力 {3},成員 {0}/{1} · 會長 {2} · 戰力 {3}
+Msg_GuildNoticeHint,공지를 입력하세요,Enter a notice,お知らせを入力,輸入公告
+Msg_GuildNoticeSaved,공지를 저장했습니다,Notice saved,お知らせを保存しました,已儲存公告
+Msg_GuildAttendCount,오늘 출석 {0}/{1}명,Checked in today {0}/{1},本日出席 {0}/{1}人,今日出席 {0}/{1}人
+Msg_GuildAttended,오늘은 이미 출석했습니다,Already checked in today,本日はすでに出席済みです,今天已出席
+Msg_GuildDonateLeft,오늘 남은 기부 {0}회,Donations left today {0},本日の残り寄付 {0}回,今日剩餘捐獻 {0}次
+Msg_GuildMemberCount,멤버 {0}/{1},Members {0}/{1},メンバー {0}/{1},成員 {0}/{1}
+Msg_GuildPower,전투력 {0},Power {0},戦闘力 {0},戰力 {0}
+Msg_GuildWeekly,주간 기여 {0},Weekly {0},週間貢献 {0},每週貢獻 {0}
+Msg_MinutesAgo,{0}분 전,{0}m ago,{0}分前,{0}分鐘前
+Msg_HoursAgo,{0}시간 전,{0}h ago,{0}時間前,{0}小時前
+Msg_DaysAgo,{0}일 전,{0}d ago,{0}日前,{0}天前
+Msg_GuildMasterConfirm,{0}님에게 길드장을 넘길까요?,Make {0} the master?,{0}さんにマスターを委任しますか？,要將會長轉讓給{0}嗎？
+Msg_GuildKickConfirm,{0}님을 추방할까요?,Kick {0}?,{0}さんを追放しますか？,要踢出{0}嗎？
+Msg_GuildLeaveConfirm,길드를 탈퇴할까요?,Leave the guild?,ギルドを脱退しますか？,要退出公會嗎？
+Msg_GuildLeft,길드를 탈퇴했습니다,Left the guild,ギルドを脱退しました,已退出公會
+Msg_GuildNoAuthority,권한이 없습니다,No permission,権限がありません,沒有權限
+Msg_GuildNameLength,길드 이름은 2~12자입니다,Guild name must be 2-12 characters,ギルド名は2~12文字です,公會名稱需2~12字
+Msg_GuildNameDuplicate,이미 있는 길드 이름입니다,That name is taken,すでに使われている名前です,名稱已被使用
+Msg_GuildCreateFail,길드를 만들 수 없습니다,Could not create the guild,ギルドを作成できません,無法建立公會
+Msg_GuildCreated,길드를 만들었습니다,Guild created,ギルドを作成しました,已建立公會
+Msg_GuildRequestEmpty,가입 신청이 없습니다,No requests,加入申請はありません,沒有加入申請
+Msg_GuildDonateReward,길드 코인 {0} · 길드 경험치 {1},Guild Coin {0} · Guild EXP {1},ギルドコイン {0} · ギルド経験値 {1},公會幣 {0} · 公會經驗 {1}
+Msg_GuildDonateCount,오늘 {0}/{1}회,Today {0}/{1},本日 {0}/{1}回,今日 {0}/{1}次
+Msg_GuildDonateDone,오늘 기부 횟수를 다 썼습니다,No donations left today,本日の寄付回数を使い切りました,今日捐獻次數已用完
+Msg_GuildBossTile,주간 누적 피해로 단계를 올려요,Raise stages with weekly damage,週間累積ダメージで段階アップ,以每週累積傷害提升階段
+Msg_GuildBossStart,{0}단계 · {1}초 동안 피해를 쌓으세요,Stage {0} · deal damage for {1}s,{0}段階 · {1}秒間ダメージを与えよう,第{0}階段 · {1}秒內累積傷害
+Msg_GuildBossDamage,피해 {0},Damage {0},ダメージ {0},傷害 {0}
+Msg_GuildBossStage,{0}단계,Stage {0},{0}段階,第{0}階段
+Msg_GuildBossNotReached,아직 이 단계에 도달하지 않았습니다,Stage not reached yet,まだこの段階に到達していません,尚未到達此階段
+Msg_GuildBossNoTries,오늘 도전 횟수를 다 썼습니다,No tries left today,本日の挑戦回数を使い切りました,今日挑戰次數已用完
+Msg_GuildBossNoRecord,이번 주 기록이 없습니다,No record this week,今週の記録がありません,本週沒有紀錄
+Msg_AlreadyClaimed,이미 받았습니다,Already claimed,受け取り済みです,已領取
+Msg_DailyReset,매일 0시 초기화,Resets daily,毎日0時リセット,每日0點重置
+Name_RemainTries,남은 도전,Tries Left,残り挑戦,剩餘挑戰
+Name_BestDamage,내 최고 피해,My Best,自己ベスト,我的最高
+Name_GuildBossReward,단계 보상 (길드 누적 피해),Stage Rewards (guild damage),段階報酬（ギルド累積ダメージ）,階段獎勵（公會累積傷害）
+Name_GuildBossRank,이번 주 기여 순위,This Week's Ranking,今週の貢献ランキング,本週貢獻排行
+Name_Sweep,소탕,Sweep,掃討,掃蕩
+Name_Challenge,도전,Challenge,挑戦,挑戰
+Msg_GuildSiegeTile,다른 길드와 공성전,Siege other guilds,他のギルドと攻城戦,與其他公會攻城
+Name_SiegeGate,성문,Gate,城門,城門
+Name_SiegeAttack,공격,Attack,攻撃,進攻
+Name_SiegeDefence,방어,Defense,防衛,防守
+Name_Win,승리,Victory,勝利,勝利
+Name_Lose,패배,Defeat,敗北,失敗
+Name_GuildSiegeRank,공성 점수 랭킹,Siege Ranking,攻城ポイントランキング,攻城積分排行
+Name_GuildSiegeRematch,상대 변경,New Rival,相手を変更,更換對手
+Name_GuildSiegeAttack,공격 시작,Attack,攻撃開始,開始進攻
+Msg_GuildRankEmpty,아직 순위가 없어요,No rankings yet,まだランキングがありません,尚無排名
+Msg_GuildSiegeTries,오늘 남은 공격 {0}/{1} · 매일 0시 초기화,Attacks left today {0}/{1} · resets daily,本日の残り攻撃 {0}/{1} · 毎日0時リセット,今日剩餘進攻 {0}/{1} · 每日0點重置
+Msg_GuildSiegeRole,우리는 공격 : 성문을 부수세요,We attack : break the gate,我々は攻撃 : 城門を破壊せよ,我方進攻：摧毀城門
+Msg_GuildSiegeGoal,{0}초 안에 성문을 부수면 승리 · 못 부수면 패배,Break the gate within {0}s to win,{0}秒以内に城門を壊せば勝利,{0}秒內摧毀城門即勝利
+Msg_GuildSiegePointDesc,승리하면 길드 공성 점수 +{0} (길드 랭킹),Win : guild siege points +{0} (guild ranking),勝利でギルド攻城ポイント +{0}（ギルドランキング）,勝利時公會攻城積分 +{0}（公會排行）
+Msg_GuildSiegePoint,길드 공성 점수 +{0},Guild siege points +{0},ギルド攻城ポイント +{0},公會攻城積分 +{0}
+Msg_GuildSiegeNote,상대 길드원은 저장된 전투력으로 싸워요. 모든 길드원의 기사와 소환수가 스킬 없이 평타로 싸웁니다,Rivals fight with their saved power. Every member's knight and summons fight with basic attacks only,相手は保存された戦闘力で戦います。全員の騎士と召喚獣が通常攻撃だけで戦います,對手以儲存的戰力作戰。所有成員的騎士與召喚獸只用普通攻擊
+Msg_GuildSiegeTeam,전투력 {0} · 기사 {1} · 소환수 {2},Power {0} · Knights {1} · Summons {2},戦闘力 {0} · 騎士 {1} · 召喚獣 {2},戰力 {0} · 騎士 {1} · 召喚獸 {2}
+Msg_GuildSiegeFinding,상대를 찾는 중...,Finding a rival...,相手を探しています...,正在尋找對手...
+Msg_GuildSiegeNoEnemy,싸울 수 있는 길드가 없어요,No guild to fight,戦えるギルドがありません,沒有可對戰的公會
+Msg_GuildSiegeNoTries,오늘 공격 횟수를 다 썼습니다,No attacks left today,本日の攻撃回数を使い切りました,今日進攻次數已用完
+Msg_GuildSiegeStart,{0}초 안에 성문을 부수세요,Break the gate within {0}s,{0}秒以内に城門を破壊せよ,在{0}秒內摧毀城門
+Msg_GuildSiegeWin,공성 성공!,Siege Won!,攻城成功！,攻城成功！
+Msg_GuildSiegeLose,공성 실패,Siege Failed,攻城失敗,攻城失敗
+Equip_Name_16011,낡은 인장 반지,Worn Signet Ring,古びた印章の指輪,破舊印章戒指
+Equip_Name_16012,낡은 해골 반지,Worn Skull Ring,古びた髑髏の指輪,破舊骷髏戒指
+Equip_Name_16013,낡은 보석 반지,Worn Gem Ring,古びた宝石の指輪,破舊寶石戒指
+Equip_Name_16014,낡은 뱀 반지,Worn Serpent Ring,古びた蛇の指輪,破舊蛇戒指
+Equip_Name_16021,강철 인장 반지,Steel Signet Ring,鋼鉄の印章の指輪,鋼鐵印章戒指
+Equip_Name_16022,강철 해골 반지,Steel Skull Ring,鋼鉄の髑髏の指輪,鋼鐵骷髏戒指
+Equip_Name_16023,강철 보석 반지,Steel Gem Ring,鋼鉄の宝石の指輪,鋼鐵寶石戒指
+Equip_Name_16024,강철 뱀 반지,Steel Serpent Ring,鋼鉄の蛇の指輪,鋼鐵蛇戒指
+Equip_Name_16031,푸른 강철 인장 반지,Bluesteel Signet Ring,蒼鋼の印章の指輪,蒼鋼印章戒指
+Equip_Name_16032,푸른 강철 해골 반지,Bluesteel Skull Ring,蒼鋼の髑髏の指輪,蒼鋼骷髏戒指
+Equip_Name_16033,푸른 강철 보석 반지,Bluesteel Gem Ring,蒼鋼の宝石の指輪,蒼鋼寶石戒指
+Equip_Name_16034,푸른 강철 뱀 반지,Bluesteel Serpent Ring,蒼鋼の蛇の指輪,蒼鋼蛇戒指
+Equip_Name_16041,심연의 인장 반지,Abyssal Signet Ring,深淵の印章の指輪,深淵印章戒指
+Equip_Name_16042,심연의 해골 반지,Abyssal Skull Ring,深淵の髑髏の指輪,深淵骷髏戒指
+Equip_Name_16043,심연의 보석 반지,Abyssal Gem Ring,深淵の宝石の指輪,深淵寶石戒指
+Equip_Name_16044,심연의 뱀 반지,Abyssal Serpent Ring,深淵の蛇の指輪,深淵蛇戒指
+Equip_Name_16051,핏빛 인장 반지,Crimson Signet Ring,血染めの印章の指輪,血染印章戒指
+Equip_Name_16052,핏빛 해골 반지,Crimson Skull Ring,血染めの髑髏の指輪,血染骷髏戒指
+Equip_Name_16053,핏빛 보석 반지,Crimson Gem Ring,血染めの宝石の指輪,血染寶石戒指
+Equip_Name_16054,핏빛 뱀 반지,Crimson Serpent Ring,血染めの蛇の指輪,血染蛇戒指
+Equip_Name_16061,초월자의 인장 반지,Transcendent Signet Ring,超越者の印章の指輪,超越者印章戒指
+Equip_Name_16062,초월자의 해골 반지,Transcendent Skull Ring,超越者の髑髏の指輪,超越者骷髏戒指
+Equip_Name_16063,초월자의 보석 반지,Transcendent Gem Ring,超越者の宝石の指輪,超越者寶石戒指
+Equip_Name_16064,초월자의 뱀 반지,Transcendent Serpent Ring,超越者の蛇の指輪,超越者蛇戒指
+Equip_Name_17011,낡은 영혼석 목걸이,Worn Soulstone Necklace,古びた魂石の首飾り,破舊魂石項鍊
+Equip_Name_17012,낡은 송곳니 목걸이,Worn Fang Necklace,古びた牙の首飾り,破舊獠牙項鍊
+Equip_Name_17013,낡은 십자 목걸이,Worn Cross Necklace,古びた十字の首飾り,破舊十字項鍊
+Equip_Name_17014,낡은 사슬 목걸이,Worn Chain Necklace,古びた鎖の首飾り,破舊鎖鏈項鍊
+Equip_Name_17021,강철 영혼석 목걸이,Steel Soulstone Necklace,鋼鉄の魂石の首飾り,鋼鐵魂石項鍊
+Equip_Name_17022,강철 송곳니 목걸이,Steel Fang Necklace,鋼鉄の牙の首飾り,鋼鐵獠牙項鍊
+Equip_Name_17023,강철 십자 목걸이,Steel Cross Necklace,鋼鉄の十字の首飾り,鋼鐵十字項鍊
+Equip_Name_17024,강철 사슬 목걸이,Steel Chain Necklace,鋼鉄の鎖の首飾り,鋼鐵鎖鏈項鍊
+Equip_Name_17031,푸른 강철 영혼석 목걸이,Bluesteel Soulstone Necklace,蒼鋼の魂石の首飾り,蒼鋼魂石項鍊
+Equip_Name_17032,푸른 강철 송곳니 목걸이,Bluesteel Fang Necklace,蒼鋼の牙の首飾り,蒼鋼獠牙項鍊
+Equip_Name_17033,푸른 강철 십자 목걸이,Bluesteel Cross Necklace,蒼鋼の十字の首飾り,蒼鋼十字項鍊
+Equip_Name_17034,푸른 강철 사슬 목걸이,Bluesteel Chain Necklace,蒼鋼の鎖の首飾り,蒼鋼鎖鏈項鍊
+Equip_Name_17041,심연의 영혼석 목걸이,Abyssal Soulstone Necklace,深淵の魂石の首飾り,深淵魂石項鍊
+Equip_Name_17042,심연의 송곳니 목걸이,Abyssal Fang Necklace,深淵の牙の首飾り,深淵獠牙項鍊
+Equip_Name_17043,심연의 십자 목걸이,Abyssal Cross Necklace,深淵の十字の首飾り,深淵十字項鍊
+Equip_Name_17044,심연의 사슬 목걸이,Abyssal Chain Necklace,深淵の鎖の首飾り,深淵鎖鏈項鍊
+Equip_Name_17051,핏빛 영혼석 목걸이,Crimson Soulstone Necklace,血染めの魂石の首飾り,血染魂石項鍊
+Equip_Name_17052,핏빛 송곳니 목걸이,Crimson Fang Necklace,血染めの牙の首飾り,血染獠牙項鍊
+Equip_Name_17053,핏빛 십자 목걸이,Crimson Cross Necklace,血染めの十字の首飾り,血染十字項鍊
+Equip_Name_17054,핏빛 사슬 목걸이,Crimson Chain Necklace,血染めの鎖の首飾り,血染鎖鏈項鍊
+Equip_Name_17061,초월자의 영혼석 목걸이,Transcendent Soulstone Necklace,超越者の魂石の首飾り,超越者魂石項鍊
+Equip_Name_17062,초월자의 송곳니 목걸이,Transcendent Fang Necklace,超越者の牙の首飾り,超越者獠牙項鍊
+Equip_Name_17063,초월자의 십자 목걸이,Transcendent Cross Necklace,超越者の十字の首飾り,超越者十字項鍊
+Equip_Name_17064,초월자의 사슬 목걸이,Transcendent Chain Necklace,超越者の鎖の首飾り,超越者鎖鏈項鍊
+Equip_Name_18011,낡은 송곳니 귀걸이,Worn Fang Earring,古びた牙の耳飾り,破舊獠牙耳環
+Equip_Name_18012,낡은 고리 귀걸이,Worn Hoop Earring,古びた輪の耳飾り,破舊圓環耳環
+Equip_Name_18013,낡은 보석 귀걸이,Worn Gem Earring,古びた宝石の耳飾り,破舊寶石耳環
+Equip_Name_18014,낡은 깃털 귀걸이,Worn Feather Earring,古びた羽の耳飾り,破舊羽毛耳環
+Equip_Name_18021,강철 송곳니 귀걸이,Steel Fang Earring,鋼鉄の牙の耳飾り,鋼鐵獠牙耳環
+Equip_Name_18022,강철 고리 귀걸이,Steel Hoop Earring,鋼鉄の輪の耳飾り,鋼鐵圓環耳環
+Equip_Name_18023,강철 보석 귀걸이,Steel Gem Earring,鋼鉄の宝石の耳飾り,鋼鐵寶石耳環
+Equip_Name_18024,강철 깃털 귀걸이,Steel Feather Earring,鋼鉄の羽の耳飾り,鋼鐵羽毛耳環
+Equip_Name_18031,푸른 강철 송곳니 귀걸이,Bluesteel Fang Earring,蒼鋼の牙の耳飾り,蒼鋼獠牙耳環
+Equip_Name_18032,푸른 강철 고리 귀걸이,Bluesteel Hoop Earring,蒼鋼の輪の耳飾り,蒼鋼圓環耳環
+Equip_Name_18033,푸른 강철 보석 귀걸이,Bluesteel Gem Earring,蒼鋼の宝石の耳飾り,蒼鋼寶石耳環
+Equip_Name_18034,푸른 강철 깃털 귀걸이,Bluesteel Feather Earring,蒼鋼の羽の耳飾り,蒼鋼羽毛耳環
+Equip_Name_18041,심연의 송곳니 귀걸이,Abyssal Fang Earring,深淵の牙の耳飾り,深淵獠牙耳環
+Equip_Name_18042,심연의 고리 귀걸이,Abyssal Hoop Earring,深淵の輪の耳飾り,深淵圓環耳環
+Equip_Name_18043,심연의 보석 귀걸이,Abyssal Gem Earring,深淵の宝石の耳飾り,深淵寶石耳環
+Equip_Name_18044,심연의 깃털 귀걸이,Abyssal Feather Earring,深淵の羽の耳飾り,深淵羽毛耳環
+Equip_Name_18051,핏빛 송곳니 귀걸이,Crimson Fang Earring,血染めの牙の耳飾り,血染獠牙耳環
+Equip_Name_18052,핏빛 고리 귀걸이,Crimson Hoop Earring,血染めの輪の耳飾り,血染圓環耳環
+Equip_Name_18053,핏빛 보석 귀걸이,Crimson Gem Earring,血染めの宝石の耳飾り,血染寶石耳環
+Equip_Name_18054,핏빛 깃털 귀걸이,Crimson Feather Earring,血染めの羽の耳飾り,血染羽毛耳環
+Equip_Name_18061,초월자의 송곳니 귀걸이,Transcendent Fang Earring,超越者の牙の耳飾り,超越者獠牙耳環
+Equip_Name_18062,초월자의 고리 귀걸이,Transcendent Hoop Earring,超越者の輪の耳飾り,超越者圓環耳環
+Equip_Name_18063,초월자의 보석 귀걸이,Transcendent Gem Earring,超越者の宝石の耳飾り,超越者寶石耳環
+Equip_Name_18064,초월자의 깃털 귀걸이,Transcendent Feather Earring,超越者の羽の耳飾り,超越者羽毛耳環
+Equip_Name_19011,낡은 선봉 휘장 I,Worn Vanguard Insignia I,古びた先鋒の徽章 I,破舊先鋒徽章 I
+Equip_Name_19012,낡은 선봉 휘장 II,Worn Vanguard Insignia II,古びた先鋒の徽章 II,破舊先鋒徽章 II
+Equip_Name_19013,낡은 선봉 휘장 III,Worn Vanguard Insignia III,古びた先鋒の徽章 III,破舊先鋒徽章 III
+Equip_Name_19014,낡은 선봉 휘장 IV,Worn Vanguard Insignia IV,古びた先鋒の徽章 IV,破舊先鋒徽章 IV
+Equip_Name_19021,강철 선봉 휘장 I,Steel Vanguard Insignia I,鋼鉄の先鋒の徽章 I,鋼鐵先鋒徽章 I
+Equip_Name_19022,강철 선봉 휘장 II,Steel Vanguard Insignia II,鋼鉄の先鋒の徽章 II,鋼鐵先鋒徽章 II
+Equip_Name_19023,강철 선봉 휘장 III,Steel Vanguard Insignia III,鋼鉄の先鋒の徽章 III,鋼鐵先鋒徽章 III
+Equip_Name_19024,강철 선봉 휘장 IV,Steel Vanguard Insignia IV,鋼鉄の先鋒の徽章 IV,鋼鐵先鋒徽章 IV
+Equip_Name_19031,푸른 강철 선봉 휘장 I,Bluesteel Vanguard Insignia I,蒼鋼の先鋒の徽章 I,蒼鋼先鋒徽章 I
+Equip_Name_19032,푸른 강철 선봉 휘장 II,Bluesteel Vanguard Insignia II,蒼鋼の先鋒の徽章 II,蒼鋼先鋒徽章 II
+Equip_Name_19033,푸른 강철 선봉 휘장 III,Bluesteel Vanguard Insignia III,蒼鋼の先鋒の徽章 III,蒼鋼先鋒徽章 III
+Equip_Name_19034,푸른 강철 선봉 휘장 IV,Bluesteel Vanguard Insignia IV,蒼鋼の先鋒の徽章 IV,蒼鋼先鋒徽章 IV
+Equip_Name_19041,심연의 선봉 휘장 I,Abyssal Vanguard Insignia I,深淵の先鋒の徽章 I,深淵先鋒徽章 I
+Equip_Name_19042,심연의 선봉 휘장 II,Abyssal Vanguard Insignia II,深淵の先鋒の徽章 II,深淵先鋒徽章 II
+Equip_Name_19043,심연의 선봉 휘장 III,Abyssal Vanguard Insignia III,深淵の先鋒の徽章 III,深淵先鋒徽章 III
+Equip_Name_19044,심연의 선봉 휘장 IV,Abyssal Vanguard Insignia IV,深淵の先鋒の徽章 IV,深淵先鋒徽章 IV
+Equip_Name_19051,핏빛 선봉 휘장 I,Crimson Vanguard Insignia I,血染めの先鋒の徽章 I,血染先鋒徽章 I
+Equip_Name_19052,핏빛 선봉 휘장 II,Crimson Vanguard Insignia II,血染めの先鋒の徽章 II,血染先鋒徽章 II
+Equip_Name_19053,핏빛 선봉 휘장 III,Crimson Vanguard Insignia III,血染めの先鋒の徽章 III,血染先鋒徽章 III
+Equip_Name_19054,핏빛 선봉 휘장 IV,Crimson Vanguard Insignia IV,血染めの先鋒の徽章 IV,血染先鋒徽章 IV
+Equip_Name_19061,초월자의 선봉 휘장 I,Transcendent Vanguard Insignia I,超越者の先鋒の徽章 I,超越者先鋒徽章 I
+Equip_Name_19062,초월자의 선봉 휘장 II,Transcendent Vanguard Insignia II,超越者の先鋒の徽章 II,超越者先鋒徽章 II
+Equip_Name_19063,초월자의 선봉 휘장 III,Transcendent Vanguard Insignia III,超越者の先鋒の徽章 III,超越者先鋒徽章 III
+Equip_Name_19064,초월자의 선봉 휘장 IV,Transcendent Vanguard Insignia IV,超越者の先鋒の徽章 IV,超越者先鋒徽章 IV
+Equip_Name_20011,낡은 중군 휘장 I,Worn Center Insignia I,古びた中軍の徽章 I,破舊中軍徽章 I
+Equip_Name_20012,낡은 중군 휘장 II,Worn Center Insignia II,古びた中軍の徽章 II,破舊中軍徽章 II
+Equip_Name_20013,낡은 중군 휘장 III,Worn Center Insignia III,古びた中軍の徽章 III,破舊中軍徽章 III
+Equip_Name_20014,낡은 중군 휘장 IV,Worn Center Insignia IV,古びた中軍の徽章 IV,破舊中軍徽章 IV
+Equip_Name_20021,강철 중군 휘장 I,Steel Center Insignia I,鋼鉄の中軍の徽章 I,鋼鐵中軍徽章 I
+Equip_Name_20022,강철 중군 휘장 II,Steel Center Insignia II,鋼鉄の中軍の徽章 II,鋼鐵中軍徽章 II
+Equip_Name_20023,강철 중군 휘장 III,Steel Center Insignia III,鋼鉄の中軍の徽章 III,鋼鐵中軍徽章 III
+Equip_Name_20024,강철 중군 휘장 IV,Steel Center Insignia IV,鋼鉄の中軍の徽章 IV,鋼鐵中軍徽章 IV
+Equip_Name_20031,푸른 강철 중군 휘장 I,Bluesteel Center Insignia I,蒼鋼の中軍の徽章 I,蒼鋼中軍徽章 I
+Equip_Name_20032,푸른 강철 중군 휘장 II,Bluesteel Center Insignia II,蒼鋼の中軍の徽章 II,蒼鋼中軍徽章 II
+Equip_Name_20033,푸른 강철 중군 휘장 III,Bluesteel Center Insignia III,蒼鋼の中軍の徽章 III,蒼鋼中軍徽章 III
+Equip_Name_20034,푸른 강철 중군 휘장 IV,Bluesteel Center Insignia IV,蒼鋼の中軍の徽章 IV,蒼鋼中軍徽章 IV
+Equip_Name_20041,심연의 중군 휘장 I,Abyssal Center Insignia I,深淵の中軍の徽章 I,深淵中軍徽章 I
+Equip_Name_20042,심연의 중군 휘장 II,Abyssal Center Insignia II,深淵の中軍の徽章 II,深淵中軍徽章 II
+Equip_Name_20043,심연의 중군 휘장 III,Abyssal Center Insignia III,深淵の中軍の徽章 III,深淵中軍徽章 III
+Equip_Name_20044,심연의 중군 휘장 IV,Abyssal Center Insignia IV,深淵の中軍の徽章 IV,深淵中軍徽章 IV
+Equip_Name_20051,핏빛 중군 휘장 I,Crimson Center Insignia I,血染めの中軍の徽章 I,血染中軍徽章 I
+Equip_Name_20052,핏빛 중군 휘장 II,Crimson Center Insignia II,血染めの中軍の徽章 II,血染中軍徽章 II
+Equip_Name_20053,핏빛 중군 휘장 III,Crimson Center Insignia III,血染めの中軍の徽章 III,血染中軍徽章 III
+Equip_Name_20054,핏빛 중군 휘장 IV,Crimson Center Insignia IV,血染めの中軍の徽章 IV,血染中軍徽章 IV
+Equip_Name_20061,초월자의 중군 휘장 I,Transcendent Center Insignia I,超越者の中軍の徽章 I,超越者中軍徽章 I
+Equip_Name_20062,초월자의 중군 휘장 II,Transcendent Center Insignia II,超越者の中軍の徽章 II,超越者中軍徽章 II
+Equip_Name_20063,초월자의 중군 휘장 III,Transcendent Center Insignia III,超越者の中軍の徽章 III,超越者中軍徽章 III
+Equip_Name_20064,초월자의 중군 휘장 IV,Transcendent Center Insignia IV,超越者の中軍の徽章 IV,超越者中軍徽章 IV
+Equip_Name_21011,낡은 후위 휘장 I,Worn Rear Insignia I,古びた後衛の徽章 I,破舊後衛徽章 I
+Equip_Name_21012,낡은 후위 휘장 II,Worn Rear Insignia II,古びた後衛の徽章 II,破舊後衛徽章 II
+Equip_Name_21013,낡은 후위 휘장 III,Worn Rear Insignia III,古びた後衛の徽章 III,破舊後衛徽章 III
+Equip_Name_21014,낡은 후위 휘장 IV,Worn Rear Insignia IV,古びた後衛の徽章 IV,破舊後衛徽章 IV
+Equip_Name_21021,강철 후위 휘장 I,Steel Rear Insignia I,鋼鉄の後衛の徽章 I,鋼鐵後衛徽章 I
+Equip_Name_21022,강철 후위 휘장 II,Steel Rear Insignia II,鋼鉄の後衛の徽章 II,鋼鐵後衛徽章 II
+Equip_Name_21023,강철 후위 휘장 III,Steel Rear Insignia III,鋼鉄の後衛の徽章 III,鋼鐵後衛徽章 III
+Equip_Name_21024,강철 후위 휘장 IV,Steel Rear Insignia IV,鋼鉄の後衛の徽章 IV,鋼鐵後衛徽章 IV
+Equip_Name_21031,푸른 강철 후위 휘장 I,Bluesteel Rear Insignia I,蒼鋼の後衛の徽章 I,蒼鋼後衛徽章 I
+Equip_Name_21032,푸른 강철 후위 휘장 II,Bluesteel Rear Insignia II,蒼鋼の後衛の徽章 II,蒼鋼後衛徽章 II
+Equip_Name_21033,푸른 강철 후위 휘장 III,Bluesteel Rear Insignia III,蒼鋼の後衛の徽章 III,蒼鋼後衛徽章 III
+Equip_Name_21034,푸른 강철 후위 휘장 IV,Bluesteel Rear Insignia IV,蒼鋼の後衛の徽章 IV,蒼鋼後衛徽章 IV
+Equip_Name_21041,심연의 후위 휘장 I,Abyssal Rear Insignia I,深淵の後衛の徽章 I,深淵後衛徽章 I
+Equip_Name_21042,심연의 후위 휘장 II,Abyssal Rear Insignia II,深淵の後衛の徽章 II,深淵後衛徽章 II
+Equip_Name_21043,심연의 후위 휘장 III,Abyssal Rear Insignia III,深淵の後衛の徽章 III,深淵後衛徽章 III
+Equip_Name_21044,심연의 후위 휘장 IV,Abyssal Rear Insignia IV,深淵の後衛の徽章 IV,深淵後衛徽章 IV
+Equip_Name_21051,핏빛 후위 휘장 I,Crimson Rear Insignia I,血染めの後衛の徽章 I,血染後衛徽章 I
+Equip_Name_21052,핏빛 후위 휘장 II,Crimson Rear Insignia II,血染めの後衛の徽章 II,血染後衛徽章 II
+Equip_Name_21053,핏빛 후위 휘장 III,Crimson Rear Insignia III,血染めの後衛の徽章 III,血染後衛徽章 III
+Equip_Name_21054,핏빛 후위 휘장 IV,Crimson Rear Insignia IV,血染めの後衛の徽章 IV,血染後衛徽章 IV
+Equip_Name_21061,초월자의 후위 휘장 I,Transcendent Rear Insignia I,超越者の後衛の徽章 I,超越者後衛徽章 I
+Equip_Name_21062,초월자의 후위 휘장 II,Transcendent Rear Insignia II,超越者の後衛の徽章 II,超越者後衛徽章 II
+Equip_Name_21063,초월자의 후위 휘장 III,Transcendent Rear Insignia III,超越者の後衛の徽章 III,超越者後衛徽章 III
+Equip_Name_21064,초월자의 후위 휘장 IV,Transcendent Rear Insignia IV,超越者の後衛の徽章 IV,超越者後衛徽章 IV
+Name_EquipType_6,반지,Ring,指輪,戒指
+Name_EquipType_7,목걸이,Necklace,首飾り,項鍊
+Name_EquipType_8,귀걸이,Earring,耳飾り,耳環
+Name_EquipType_9,선봉 휘장,Vanguard Insignia,先鋒の徽章,先鋒徽章
+Name_EquipType_10,중군 휘장,Center Insignia,中軍の徽章,中軍徽章
+Name_EquipType_11,후위 휘장,Rear Insignia,後衛の徽章,後衛徽章
+Name_Accessory,장신구,Accessory,アクセサリー,飾品
+Msg_SummonRowCount,{0}열  {1},Row {0}  {1},{0}列  {1},{0}列  {1}
+Msg_NotEnoughAccessoryStone,장신구 강화석이 부족합니다,Not enough accessory stones,アクセサリー強化石が不足しています,飾品強化石不足
+Goods_Name_13,장신구 강화석,Accessory Stone,アクセサリー強化石,飾品強化石
+Goods_Name_104,장신구 던전 입장권,Accessory Dungeon Key,アクセサリーダンジョン入場券,飾品地城入場券
+World_Name_1004,장신구 던전,Accessory Dungeon,アクセサリーダンジョン,飾品地城
+Name_JobAdvanceDone,전직 완료,Advancement Complete,転職完了,轉職完成
+Msg_JobAdvanceTier,{0}차 전직 완료,Tier {0} Advancement,{0}次転職完了,第{0}次轉職完成
+Name_NewSummon,새 소환수,New Summon,新しい召喚獣,新召喚獸
+Msg_SummonRange,사거리 {0:0.#},Range {0:0.#},射程 {0:0.#},射程 {0:0.#}
+Name_RateInfo,확률 정보,Rates,確率情報,機率資訊
+Msg_RelicRateNote,최대 레벨이 아닌 유물이 모두 같은 확률로 나옵니다,Every relic not at max level has the same chance,最大レベルでない遺物はすべて同じ確率で出ます,未達最高等級的遺物機率皆相同
+Msg_RelicRateLocked,{0}을(를) 모두 최대 레벨로 올리면 열립니다,Unlocks when all {0} reach max level,{0}をすべて最大レベルにすると開放されます,{0}全部達到最高等級後開放
+Name_MaxLevel,최대 레벨,Max Level,最大レベル,最高等級
+Goods_Name_105,레이드 보상권,Raid Reward Pass,レイド報酬券,團隊副本獎勵券
+World_Name_3001,디펜스 레이드,Defense Raid,ディフェンスレイド,防禦團隊副本
+Msg_WorldConnecting,월드 서버에 접속 중입니다.,Connecting to the world server.,ワールドサーバーに接続中です。,正在連線至世界伺服器。
+Msg_WorldNotConnected,월드 서버와 연결되지 않았습니다.,Not connected to the world server.,ワールドサーバーに接続されていません。,未連線至世界伺服器。
+Msg_RaidAlreadyInRoom,이미 레이드 방에 있습니다.,You are already in a raid room.,すでにレイドルームにいます。,已在團隊副本房間中。
+Msg_RaidWait,잠시 후 다시 시도해 주세요.,Please try again in a moment.,しばらくしてから再度お試しください。,請稍後再試。
+Msg_RaidRoomFull,방이 가득 찼거나 이미 시작했습니다.,The room is full or has already started.,ルームが満員か、すでに開始しています。,房間已滿或已開始。
+Msg_RaidRoomNotFound,방을 찾을 수 없습니다.,Room not found.,ルームが見つかりません。,找不到房間。
+Msg_RaidLeaderOnly,방장만 시작할 수 있습니다.,Only the leader can start.,ルームリーダーのみ開始できます。,只有房主可以開始。
+Msg_RaidRoomDisbanded,방장이 나가 방이 해산되었습니다.,The leader left and the room was closed.,リーダーが退出したためルームが解散しました。,房主離開，房間已解散。
+Msg_RaidStepLimit,앞 단계를 클리어하면 열립니다.,Clear the previous difficulty to unlock.,前の段階をクリアすると解放されます。,通關前一階段後解鎖。
+Msg_RaidHelpCoolTime,{0}초 뒤에 다시 보낼 수 있습니다.,You can send again in {0}s.,{0}秒後に再送信できます。,{0}秒後可再次發送。
+Msg_RaidHelpSent,채팅에 방을 알렸습니다.,Posted the room in chat.,チャットにルームを告知しました。,已在聊天中公告房間。
+Name_RaidStone,수호석,Ward Stone,守護石,守護石
+Msg_RaidStart,{0}단계 · 수호석을 지키세요,Stage {0} · Protect the ward stone,{0}段階 · 守護石を守りましょう,第{0}階段 · 守護守護石
+Msg_RaidClear,방어 성공!,Defense Successful!,防衛成功！,防禦成功！
+Msg_RaidFail,방어 실패,Defense Failed,防衛失敗,防禦失敗
+Name_RaidLabel,RAID,RAID,RAID,RAID
+Name_Raid,레이드,Raid,レイド,團隊副本
+Msg_RaidDesc,4명이 수호석을 지키는 협동 방어  ·  {0}초 동안 몰려오는 적을 모두 처치,Four players guard the ward stone  ·  Defeat every enemy that pours in for {0}s,4人で守護石を守る協力防衛  ·  {0}秒間押し寄せる敵をすべて撃破,4人協力守護守護石  ·  擊敗{0}秒內湧入的所有敵人
+Name_RaidStep,단계,Stage,段階,階段
+Msg_RaidRewardCount,보상 횟수 {0} / {1}  ·  매일 0시 충전,Rewards {0} / {1}  ·  Refills daily at 0:00,報酬回数 {0} / {1}  ·  毎日0時に補充,獎勵次數 {0} / {1}  ·  每日0點補充
+Msg_RaidRecommend,추천 스테이지 {0},Recommended Stage {0},推奨ステージ {0},推薦關卡 {0}
+Name_RaidClear,클리어,Cleared,クリア,已通關
+Name_RaidPick,선택,Selected,選択,已選擇
+Name_RaidFind,방 찾기,Find Room,ルーム検索,尋找房間
+Name_RaidCreate,방 만들기,Create Room,ルーム作成,建立房間
+Name_RaidQuick,빠른 매칭,Quick Match,クイックマッチ,快速配對
+Msg_RaidJoinable,{0}단계까지 참여할 수 있어요,You can join up to stage {0},{0}段階まで参加できます,最多可參加第{0}階段
+Name_RaidJoin,참여,Join,参加,參加
+Msg_RaidRoomLocked,아직 못 들어가는 단계,Stage not unlocked yet,まだ入れない段階,尚未解鎖的階段
+Msg_RaidRoomEmpty,지금 열린 방이 없어요,No rooms are open right now,現在開いているルームはありません,目前沒有開啟的房間
+Msg_RaidRoomEmptyDesc,방을 만들고 채팅에 알려 파티원을 모아 보세요,Create a room and post it in chat to gather a party,ルームを作ってチャットで仲間を集めましょう,建立房間並在聊天中招募隊友
+Name_RaidRoom,파티 대기실,Party Lobby,パーティー待機室,隊伍等待室
+Msg_RaidRoomInfo,디펜스 레이드  ·  {0}단계  ·  추천 스테이지 {1},Defense Raid  ·  Stage {0}  ·  Recommended Stage {1},ディフェンスレイド  ·  {0}段階  ·  推奨ステージ {1},防禦團隊副本  ·  第{0}階段  ·  推薦關卡 {1}
+Name_RaidLeader,방장,Leader,リーダー,房主
+Name_RaidMe,나,Me,自分,我
+Name_RaidEmptySeat,빈 자리,Empty,空席,空位
+Name_RaidHelp,채팅에 알리기,Post in Chat,チャットで告知,在聊天中公告
+Name_RaidStart,시작,Start,開始,開始
+Msg_RaidWaitStart,방장이 시작하면 입장,Enter when the leader starts,リーダーが開始すると入場,房主開始後進入
+Msg_RaidStepParty,{0}단계  ·  {1}인,Stage {0}  ·  {1} players,{0}段階  ·  {1}人,第{0}階段  ·  {1}人
+Name_RaidRemainEnemy,남은 적,Enemies Left,残りの敵,剩餘敵人
+Name_RaidTimeLeft,남은 시간,Time Left,残り時間,剩餘時間
+Msg_RaidSpawn,적 출현 중  ·  {0}초,Enemies arriving  ·  {0}s,敵出現中  ·  {0}秒,敵人出現中  ·  {0}秒
+Name_RaidShare,피해 비율,Damage Share,ダメージ比率,傷害比例
+Name_RaidDead,전투 불능,Down,戦闘不能,無法戰鬥
+Msg_RaidShare,기여 {0}%,Share {0}%,貢献 {0}%,貢獻 {0}%
+Msg_RaidLeaveDesc,나가면 이번 레이드에 다시 들어올 수 없습니다.,You cannot rejoin this raid if you leave.,退出するとこのレイドに再入場できません。,離開後無法重新加入本次團隊副本。
+Msg_RaidLeaveLeader,방장이 나가면 파티 모두 실패합니다.,If the leader leaves the whole party fails.,リーダーが退出するとパーティー全員が失敗します。,房主離開則全隊失敗。
+Name_RaidResultTime,걸린 시간,Clear Time,クリア時間,通關時間
+Name_RaidResultRemain,남은 적,Enemies Left,残りの敵,剩餘敵人
+Name_RaidResultDamage,내 피해,My Damage,自分のダメージ,我的傷害
+Name_RaidResultContrib,기여,Contribution,貢献,貢獻
+Msg_RaidRewardLeft,보상 횟수 {0} / {1} 남음,{0} / {1} rewards left,報酬回数 残り {0} / {1},獎勵次數剩餘 {0} / {1}
+Msg_RaidNoReward,보상 없음,No reward,報酬なし,無獎勵
+Name_MVP,MVP,MVP,MVP,MVP
+Msg_RaidHelpTitle,디펜스 레이드  {0}단계,Defense Raid  Stage {0},ディフェンスレイド  {0}段階,防禦團隊副本  第{0}階段
+Msg_RaidHelpDesc,함께 수호석을 지켜요!,Let's guard the ward stone together!,一緒に守護石を守ろう！,一起守護守護石吧！
+Name_Send,보내기,Send,送信,發送
+Goods_Name_14,제작 망치,Crafting Hammer,製作ハンマー,製作鐵鎚
+Name_Close,닫기,Close,閉じる,關閉
+Name_CraftLevel,제작 레벨,Craft Level,製作レベル,製作等級
+Msg_CraftOpenLevel,제작 Lv.{0},Craft Lv.{0},製作 Lv.{0},製作 Lv.{0}
+Msg_CraftMulti,{0}회 제작,Craft x{0},{0}回製作,製作{0}次
+Name_AutoDismantle,자동 분해,Auto Dismantle,自動分解,自動分解
+Name_Dismantle,분해,Dismantle,分解,分解
+Name_CraftBetter,더 강한 장비 발견,Stronger Gear Found,より強い装備を発見,發現更強裝備
+Name_NewEquip,새 장비,New Gear,新しい装備,新裝備
+Name_CraftFirst,새 장비 장착,Equip New Gear,新しい装備を装着,裝備新裝備
+Msg_CraftEmpty,장착 중인 {0} 없음,No {0} equipped,装着中の{0}なし,未裝備{0}
+Msg_CraftEmptyNote,첫 장비는 장착하면 바로 능력치가 오릅니다,Equip it to raise your stats,装着するとすぐ能力値が上がります,裝備後能力值立即提升
+Msg_CraftProgress,{0}회 제작 중 {1}회째,Craft {1} of {0},{0}回製作中 {1}回目,製作{0}次中 第{1}次
+Msg_NotEnoughCraftCost,제작 망치가 부족합니다,Not enough crafting hammers,製作ハンマーが不足しています,製作鐵鎚不足
+Msg_CraftItemLevel,장비 레벨 {0} ~ {1},Gear Lv.{0} ~ {1},装備レベル {0} ~ {1},裝備等級 {0} ~ {1}
+Name_CraftType_1,무기,Weapon,武器,武器
+Name_CraftType_2,갑옷,Armor,鎧,鎧甲
+Name_CraftType_3,투구,Helmet,兜,頭盔
+Name_CraftType_4,장갑,Gloves,手袋,手套
+Name_CraftType_5,신발,Boots,ブーツ,靴子
+Name_CraftType_6,망토,Cloak,マント,斗篷
+Name_CraftType_7,벨트,Belt,ベルト,腰帶
+Name_CraftType_8,목걸이,Necklace,ネックレス,項鍊
+Name_CraftType_9,반지,Ring,指輪,戒指
+Name_CraftType_10,귀걸이,Earring,イヤリング,耳環

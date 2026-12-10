@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - ForeUI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1501909059
+    locked: 0
+  - name: MIddleground
+    uniqueID: 2258789635
+    locked: 0
+  - name: FieldBackUI
+    uniqueID: 1731064557
+    locked: 0
+  - name: Character
+    uniqueID: 126468503
+    locked: 0
+  - name: Effect
+    uniqueID: 2783622263
+    locked: 0
+  - name: FieldForeUI
+    uniqueID: 1126380921
+    locked: 0
+  - name: UI
+    uniqueID: 3088445765
+    locked: 0

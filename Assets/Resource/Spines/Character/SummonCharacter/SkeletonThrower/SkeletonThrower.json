@@ -1,0 +1,1117 @@
+{
+ "skeleton": {
+  "hash": "",
+  "spine": "4.1.24",
+  "x": -32.0,
+  "y": -11.0,
+  "width": 82.0,
+  "height": 114.0,
+  "images": "./",
+  "audio": ""
+ },
+ "bones": [
+  {
+   "name": "root"
+  },
+  {
+   "name": "body",
+   "parent": "root"
+  }
+ ],
+ "slots": [
+  {
+   "name": "fx_back",
+   "bone": "root"
+  },
+  {
+   "name": "body",
+   "bone": "body",
+   "attachment": "idle_body_00"
+  },
+  {
+   "name": "fx_front",
+   "bone": "root"
+  }
+ ],
+ "skins": [
+  {
+   "name": "default",
+   "attachments": {
+    "fx_back": {
+     "dead_back_13": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 8,
+      "height": 3
+     },
+     "dead_back_14": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 18,
+      "height": 5
+     },
+     "dead_back_15": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 28,
+      "height": 9
+     },
+     "dead_back_16": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 36,
+      "height": 11
+     },
+     "dead_back_17": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 46,
+      "height": 13
+     },
+     "dead_back_18": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 56,
+      "height": 17
+     },
+     "dead_back_19": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 58,
+      "height": 17
+     },
+     "dead_back_20": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 58,
+      "height": 17
+     },
+     "dead_back_21": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 60,
+      "height": 17
+     },
+     "dead_back_22": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 60,
+      "height": 19
+     },
+     "dead_back_23": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 60,
+      "height": 19
+     },
+     "dead_back_24": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 62,
+      "height": 19
+     },
+     "dead_back_25": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 62,
+      "height": 19
+     },
+     "dead_back_26": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 64,
+      "height": 19
+     },
+     "dead_back_27": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 50,
+      "height": 15
+     },
+     "dead_back_28": {
+      "x": 12.0,
+      "y": -1.5,
+      "width": 26,
+      "height": 7
+     }
+    },
+    "body": {
+     "idle_body_00": {
+      "x": -1.0,
+      "y": 43.0,
+      "width": 44,
+      "height": 86
+     },
+     "idle_body_06": {
+      "x": -1.0,
+      "y": 43.0,
+      "width": 44,
+      "height": 86
+     },
+     "idle_body_12": {
+      "x": -1.5,
+      "y": 44.0,
+      "width": 43,
+      "height": 88
+     },
+     "idle_body_18": {
+      "x": -1.5,
+      "y": 43.5,
+      "width": 43,
+      "height": 87
+     },
+     "move_body_00": {
+      "x": 1.5,
+      "y": 43.0,
+      "width": 45,
+      "height": 86
+     },
+     "move_body_02": {
+      "x": 6.0,
+      "y": 42.5,
+      "width": 46,
+      "height": 85
+     },
+     "move_body_04": {
+      "x": 8.5,
+      "y": 43.0,
+      "width": 47,
+      "height": 86
+     },
+     "move_body_06": {
+      "x": 7.5,
+      "y": 42.5,
+      "width": 49,
+      "height": 85
+     },
+     "move_body_08": {
+      "x": 5.5,
+      "y": 43.0,
+      "width": 45,
+      "height": 86
+     },
+     "move_body_10": {
+      "x": 1.5,
+      "y": 44.0,
+      "width": 43,
+      "height": 88
+     },
+     "attack_body_02": {
+      "x": -7.5,
+      "y": 43.5,
+      "width": 49,
+      "height": 87
+     },
+     "attack_body_04": {
+      "x": -2.5,
+      "y": 43.5,
+      "width": 51,
+      "height": 87
+     },
+     "attack_body_05": {
+      "x": 13.5,
+      "y": 44.0,
+      "width": 73,
+      "height": 84
+     },
+     "attack_body_07": {
+      "x": 10.5,
+      "y": 43.0,
+      "width": 53,
+      "height": 86
+     },
+     "attack_body_09": {
+      "x": 3.0,
+      "y": 43.0,
+      "width": 40,
+      "height": 86
+     },
+     "attack_body_11": {
+      "x": 1.0,
+      "y": 42.5,
+      "width": 40,
+      "height": 85
+     },
+     "attack_body_14": {
+      "x": 0.5,
+      "y": 43.0,
+      "width": 43,
+      "height": 86
+     },
+     "dead_body_00": {
+      "x": -1.0,
+      "y": 43.0,
+      "width": 44,
+      "height": 86
+     },
+     "dead_body_01": {
+      "x": -3.0,
+      "y": 44.5,
+      "width": 38,
+      "height": 89
+     },
+     "dead_body_02": {
+      "x": -2.0,
+      "y": 44.5,
+      "width": 38,
+      "height": 89
+     },
+     "dead_body_03": {
+      "x": 3.0,
+      "y": 40.5,
+      "width": 50,
+      "height": 81
+     },
+     "dead_body_05": {
+      "x": 7.5,
+      "y": 36.0,
+      "width": 55,
+      "height": 68
+     },
+     "dead_body_07": {
+      "x": 6.0,
+      "y": 24.5,
+      "width": 58,
+      "height": 49
+     },
+     "dead_body_09": {
+      "x": 10.0,
+      "y": 16.0,
+      "width": 66,
+      "height": 32
+     },
+     "dead_body_11": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_16": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_17": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_18": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_19": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_20": {
+      "x": 12.5,
+      "y": 10.5,
+      "width": 71,
+      "height": 23
+     },
+     "dead_body_21": {
+      "x": 12.0,
+      "y": 10.5,
+      "width": 68,
+      "height": 23
+     },
+     "dead_body_22": {
+      "x": 9.5,
+      "y": 15.0,
+      "width": 17,
+      "height": 12
+     },
+     "dead_body_23": {
+      "x": 17.0,
+      "y": 13.0,
+      "width": 18,
+      "height": 14
+     },
+     "dead_body_24": {
+      "x": 15.5,
+      "y": 13.5,
+      "width": 11,
+      "height": 13
+     },
+     "dead_body_25": {
+      "x": 17.0,
+      "y": 16.0,
+      "width": 2,
+      "height": 2
+     }
+    },
+    "fx_front": {
+     "dead_front_00": {
+      "x": 1.5,
+      "y": 47.0,
+      "width": 15,
+      "height": 14
+     },
+     "dead_front_01": {
+      "x": 2.0,
+      "y": 47.5,
+      "width": 24,
+      "height": 17
+     },
+     "dead_front_02": {
+      "x": -4.0,
+      "y": 37.0,
+      "width": 30,
+      "height": 32
+     },
+     "dead_front_03": {
+      "x": -7.5,
+      "y": 27.0,
+      "width": 25,
+      "height": 46
+     },
+     "dead_front_11": {
+      "x": 13.0,
+      "y": 2.0,
+      "width": 56,
+      "height": 2
+     },
+     "dead_front_12": {
+      "x": 13.0,
+      "y": 4.5,
+      "width": 58,
+      "height": 5
+     },
+     "dead_front_13": {
+      "x": 14.0,
+      "y": 6.5,
+      "width": 60,
+      "height": 5
+     },
+     "dead_front_14": {
+      "x": 16.0,
+      "y": 9.5,
+      "width": 60,
+      "height": 7
+     },
+     "dead_front_15": {
+      "x": 16.5,
+      "y": 11.0,
+      "width": 59,
+      "height": 8
+     },
+     "dead_front_16": {
+      "x": 16.5,
+      "y": 11.5,
+      "width": 61,
+      "height": 7
+     },
+     "dead_front_17": {
+      "x": 16.0,
+      "y": 12.5,
+      "width": 60,
+      "height": 7
+     },
+     "dead_front_18": {
+      "x": 17.0,
+      "y": 14.5,
+      "width": 62,
+      "height": 7
+     },
+     "dead_front_19": {
+      "x": -4.5,
+      "y": 16.0,
+      "width": 15,
+      "height": 4
+     },
+     "dead_front_20": {
+      "x": 6.5,
+      "y": 36.0,
+      "width": 27,
+      "height": 40
+     },
+     "dead_front_21": {
+      "x": 10.5,
+      "y": 39.5,
+      "width": 27,
+      "height": 63
+     },
+     "dead_front_22": {
+      "x": 4.5,
+      "y": 46.0,
+      "width": 19,
+      "height": 74
+     },
+     "dead_front_23": {
+      "x": 11.0,
+      "y": 47.5,
+      "width": 30,
+      "height": 83
+     },
+     "dead_front_24": {
+      "x": 16.5,
+      "y": 49.0,
+      "width": 43,
+      "height": 84
+     },
+     "dead_front_25": {
+      "x": 11.0,
+      "y": 57.0,
+      "width": 48,
+      "height": 84
+     },
+     "dead_front_26": {
+      "x": -1.5,
+      "y": 61.5,
+      "width": 33,
+      "height": 83
+     },
+     "dead_front_27": {
+      "x": -3.5,
+      "y": 59.5,
+      "width": 33,
+      "height": 39
+     },
+     "dead_front_28": {
+      "x": 8.5,
+      "y": 50.0,
+      "width": 3,
+      "height": 4
+     }
+    }
+   }
+  }
+ ],
+ "events": {
+  "damage": {}
+ },
+ "animations": {
+  "idle": {
+   "slots": {
+    "body": {
+     "attachment": [
+      {
+       "name": "idle_body_00"
+      },
+      {
+       "name": "idle_body_06",
+       "time": 0.3
+      },
+      {
+       "name": "idle_body_12",
+       "time": 0.6
+      },
+      {
+       "name": "idle_body_18",
+       "time": 0.9
+      },
+      {
+       "time": 1.2,
+       "name": "idle_body_00"
+      }
+     ]
+    }
+   }
+  },
+  "move": {
+   "slots": {
+    "body": {
+     "attachment": [
+      {
+       "name": "move_body_00"
+      },
+      {
+       "name": "move_body_02",
+       "time": 0.1
+      },
+      {
+       "name": "move_body_04",
+       "time": 0.2
+      },
+      {
+       "name": "move_body_06",
+       "time": 0.3
+      },
+      {
+       "name": "move_body_08",
+       "time": 0.4
+      },
+      {
+       "name": "move_body_10",
+       "time": 0.5
+      },
+      {
+       "time": 0.6,
+       "name": "move_body_00"
+      }
+     ]
+    }
+   }
+  },
+  "attack": {
+   "slots": {
+    "body": {
+     "attachment": [
+      {
+       "name": "idle_body_00"
+      },
+      {
+       "name": "attack_body_02",
+       "time": 0.1
+      },
+      {
+       "name": "attack_body_04",
+       "time": 0.2
+      },
+      {
+       "name": "attack_body_05",
+       "time": 0.25
+      },
+      {
+       "name": "attack_body_07",
+       "time": 0.35
+      },
+      {
+       "name": "attack_body_09",
+       "time": 0.45
+      },
+      {
+       "name": "attack_body_11",
+       "time": 0.55
+      },
+      {
+       "name": "attack_body_14",
+       "time": 0.7
+      },
+      {
+       "time": 0.8,
+       "name": "attack_body_14"
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "time": 0.25,
+     "name": "damage"
+    }
+   ]
+  },
+  "dead": {
+   "slots": {
+    "fx_back": {
+     "attachment": [
+      {
+       "name": null
+      },
+      {
+       "name": "dead_back_13",
+       "time": 0.65
+      },
+      {
+       "name": "dead_back_14",
+       "time": 0.7
+      },
+      {
+       "name": "dead_back_15",
+       "time": 0.75
+      },
+      {
+       "name": "dead_back_16",
+       "time": 0.8
+      },
+      {
+       "name": "dead_back_17",
+       "time": 0.85
+      },
+      {
+       "name": "dead_back_18",
+       "time": 0.9
+      },
+      {
+       "name": "dead_back_19",
+       "time": 0.95
+      },
+      {
+       "name": "dead_back_20",
+       "time": 1.0
+      },
+      {
+       "name": "dead_back_21",
+       "time": 1.05
+      },
+      {
+       "name": "dead_back_22",
+       "time": 1.1
+      },
+      {
+       "name": "dead_back_23",
+       "time": 1.15
+      },
+      {
+       "name": "dead_back_24",
+       "time": 1.2
+      },
+      {
+       "name": "dead_back_25",
+       "time": 1.25
+      },
+      {
+       "name": "dead_back_26",
+       "time": 1.3
+      },
+      {
+       "name": "dead_back_27",
+       "time": 1.35
+      },
+      {
+       "name": "dead_back_28",
+       "time": 1.4
+      },
+      {
+       "name": null,
+       "time": 1.45
+      },
+      {
+       "time": 1.5,
+       "name": null
+      }
+     ]
+    },
+    "body": {
+     "attachment": [
+      {
+       "name": "dead_body_00"
+      },
+      {
+       "name": "dead_body_01",
+       "time": 0.05
+      },
+      {
+       "name": "dead_body_02",
+       "time": 0.1
+      },
+      {
+       "name": "dead_body_03",
+       "time": 0.15
+      },
+      {
+       "name": "dead_body_05",
+       "time": 0.25
+      },
+      {
+       "name": "dead_body_07",
+       "time": 0.35
+      },
+      {
+       "name": "dead_body_09",
+       "time": 0.45
+      },
+      {
+       "name": "dead_body_11",
+       "time": 0.55
+      },
+      {
+       "name": "dead_body_16",
+       "time": 0.8
+      },
+      {
+       "name": "dead_body_17",
+       "time": 0.85
+      },
+      {
+       "name": "dead_body_18",
+       "time": 0.9
+      },
+      {
+       "name": "dead_body_19",
+       "time": 0.95
+      },
+      {
+       "name": "dead_body_20",
+       "time": 1.0
+      },
+      {
+       "name": "dead_body_21",
+       "time": 1.05
+      },
+      {
+       "name": "dead_body_22",
+       "time": 1.1
+      },
+      {
+       "name": "dead_body_23",
+       "time": 1.15
+      },
+      {
+       "name": "dead_body_24",
+       "time": 1.2
+      },
+      {
+       "name": "dead_body_25",
+       "time": 1.25
+      },
+      {
+       "name": null,
+       "time": 1.3
+      },
+      {
+       "time": 1.5,
+       "name": null
+      }
+     ]
+    },
+    "fx_front": {
+     "attachment": [
+      {
+       "name": "dead_front_00"
+      },
+      {
+       "name": "dead_front_01",
+       "time": 0.05
+      },
+      {
+       "name": "dead_front_02",
+       "time": 0.1
+      },
+      {
+       "name": "dead_front_03",
+       "time": 0.15
+      },
+      {
+       "name": null,
+       "time": 0.2
+      },
+      {
+       "name": "dead_front_11",
+       "time": 0.55
+      },
+      {
+       "name": "dead_front_12",
+       "time": 0.6
+      },
+      {
+       "name": "dead_front_13",
+       "time": 0.65
+      },
+      {
+       "name": "dead_front_14",
+       "time": 0.7
+      },
+      {
+       "name": "dead_front_15",
+       "time": 0.75
+      },
+      {
+       "name": "dead_front_16",
+       "time": 0.8
+      },
+      {
+       "name": "dead_front_17",
+       "time": 0.85
+      },
+      {
+       "name": "dead_front_18",
+       "time": 0.9
+      },
+      {
+       "name": "dead_front_19",
+       "time": 0.95
+      },
+      {
+       "name": "dead_front_20",
+       "time": 1.0
+      },
+      {
+       "name": "dead_front_21",
+       "time": 1.05
+      },
+      {
+       "name": "dead_front_22",
+       "time": 1.1
+      },
+      {
+       "name": "dead_front_23",
+       "time": 1.15
+      },
+      {
+       "name": "dead_front_24",
+       "time": 1.2
+      },
+      {
+       "name": "dead_front_25",
+       "time": 1.25
+      },
+      {
+       "name": "dead_front_26",
+       "time": 1.3
+      },
+      {
+       "name": "dead_front_27",
+       "time": 1.35
+      },
+      {
+       "name": "dead_front_28",
+       "time": 1.4
+      },
+      {
+       "name": null,
+       "time": 1.45
+      },
+      {
+       "time": 1.5,
+       "name": null
+      }
+     ]
+    }
+   }
+  },
+  "appear": {
+   "slots": {
+    "fx_back": {
+     "attachment": [
+      {
+       "name": null
+      },
+      {
+       "name": "dead_back_28",
+       "time": 0.05
+      },
+      {
+       "name": "dead_back_27",
+       "time": 0.1
+      },
+      {
+       "name": "dead_back_26",
+       "time": 0.15
+      },
+      {
+       "name": "dead_back_25",
+       "time": 0.2
+      },
+      {
+       "name": "dead_back_24",
+       "time": 0.25
+      },
+      {
+       "name": "dead_back_23",
+       "time": 0.3
+      },
+      {
+       "name": "dead_back_22",
+       "time": 0.35
+      },
+      {
+       "name": "dead_back_21",
+       "time": 0.4
+      },
+      {
+       "name": "dead_back_20",
+       "time": 0.45
+      },
+      {
+       "name": "dead_back_19",
+       "time": 0.5
+      },
+      {
+       "name": "dead_back_18",
+       "time": 0.55
+      },
+      {
+       "name": "dead_back_17",
+       "time": 0.6
+      },
+      {
+       "name": "dead_back_16",
+       "time": 0.65
+      },
+      {
+       "name": "dead_back_15",
+       "time": 0.7
+      },
+      {
+       "name": "dead_back_14",
+       "time": 0.75
+      },
+      {
+       "name": "dead_back_13",
+       "time": 0.8
+      },
+      {
+       "name": null,
+       "time": 0.85
+      },
+      {
+       "time": 1.4,
+       "name": null
+      }
+     ]
+    },
+    "body": {
+     "attachment": [
+      {
+       "name": null
+      },
+      {
+       "name": "dead_body_25",
+       "time": 0.2
+      },
+      {
+       "name": "dead_body_24",
+       "time": 0.25
+      },
+      {
+       "name": "dead_body_23",
+       "time": 0.3
+      },
+      {
+       "name": "dead_body_22",
+       "time": 0.35
+      },
+      {
+       "name": "dead_body_21",
+       "time": 0.4
+      },
+      {
+       "name": "dead_body_20",
+       "time": 0.45
+      },
+      {
+       "name": "dead_body_19",
+       "time": 0.5
+      },
+      {
+       "name": "dead_body_18",
+       "time": 0.55
+      },
+      {
+       "name": "dead_body_17",
+       "time": 0.6
+      },
+      {
+       "name": "dead_body_16",
+       "time": 0.65
+      },
+      {
+       "name": "dead_body_11",
+       "time": 0.7
+      },
+      {
+       "name": "dead_body_09",
+       "time": 0.95
+      },
+      {
+       "name": "dead_body_07",
+       "time": 1.05
+      },
+      {
+       "name": "dead_body_05",
+       "time": 1.15
+      },
+      {
+       "name": "dead_body_03",
+       "time": 1.25
+      },
+      {
+       "name": "idle_body_00",
+       "time": 1.3
+      },
+      {
+       "time": 1.4,
+       "name": "idle_body_00"
+      }
+     ]
+    },
+    "fx_front": {
+     "attachment": [
+      {
+       "name": null
+      },
+      {
+       "name": "dead_front_28",
+       "time": 0.05
+      },
+      {
+       "name": "dead_front_27",
+       "time": 0.1
+      },
+      {
+       "name": "dead_front_26",
+       "time": 0.15
+      },
+      {
+       "name": "dead_front_25",
+       "time": 0.2
+      },
+      {
+       "name": "dead_front_24",
+       "time": 0.25
+      },
+      {
+       "name": "dead_front_23",
+       "time": 0.3
+      },
+      {
+       "name": "dead_front_22",
+       "time": 0.35
+      },
+      {
+       "name": "dead_front_21",
+       "time": 0.4
+      },
+      {
+       "name": "dead_front_20",
+       "time": 0.45
+      },
+      {
+       "name": "dead_front_19",
+       "time": 0.5
+      },
+      {
+       "name": "dead_front_18",
+       "time": 0.55
+      },
+      {
+       "name": "dead_front_17",
+       "time": 0.6
+      },
+      {
+       "name": "dead_front_16",
+       "time": 0.65
+      },
+      {
+       "name": "dead_front_15",
+       "time": 0.7
+      },
+      {
+       "name": "dead_front_14",
+       "time": 0.75
+      },
+      {
+       "name": "dead_front_13",
+       "time": 0.8
+      },
+      {
+       "name": "dead_front_12",
+       "time": 0.85
+      },
+      {
+       "name": "dead_front_11",
+       "time": 0.9
+      },
+      {
+       "name": null,
+       "time": 0.95
+      },
+      {
+       "time": 1.4,
+       "name": null
+      }
+     ]
+    }
+   }
+  }
+ }
+}

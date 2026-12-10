@@ -1,0 +1,12 @@
+# Claude-Code-Game-Studios 스킬 설정 (일부 스킬만 설치됨)
+schema_version: 1
+
+engine:
+  name: Unity
+  version: 2022.3.62f3
+  # SDK 폴더(TheBackend, Firebase 등)를 스캔하지 않도록 게임 코드 폴더로 한정
+  code_root: Assets/Scripts
+
+performance:
+  target_framerate: 60
+  frame_budget_ms: 16.67

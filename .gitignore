@@ -1,0 +1,26 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/bin/
+
+# IDE / solution files (Unity regenerates these)
+.vs/
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.vsconfig
+
+# Crash dumps
+mono_crash.*
+
+# OS
+.DS_Store
+
+# 시안·차트 원본·도구 (git 밖에서 관리)
+/docs/

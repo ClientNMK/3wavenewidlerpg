@@ -1,0 +1,199 @@
+{
+ "skeleton": {
+  "hash": "",
+  "spine": "4.1.24",
+  "x": -88.0,
+  "y": -88.0,
+  "width": 176.0,
+  "height": 176.0,
+  "images": "./",
+  "audio": ""
+ },
+ "bones": [
+  {
+   "name": "root"
+  },
+  {
+   "name": "body",
+   "parent": "root"
+  }
+ ],
+ "slots": [
+  {
+   "name": "fx_back",
+   "bone": "root"
+  },
+  {
+   "name": "body",
+   "bone": "body",
+   "attachment": "common_body_00"
+  },
+  {
+   "name": "fx_front",
+   "bone": "root"
+  }
+ ],
+ "skins": [
+  {
+   "name": "default",
+   "attachments": {
+    "body": {
+     "common_body_00": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 96,
+      "height": 96
+     },
+     "common_body_01": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 120,
+      "height": 120
+     },
+     "common_body_02": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 138,
+      "height": 138
+     },
+     "common_body_03": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 154,
+      "height": 154
+     },
+     "common_body_04": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 164,
+      "height": 164
+     },
+     "common_body_05": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 172,
+      "height": 172
+     },
+     "common_body_06": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 174,
+      "height": 174
+     },
+     "common_body_07": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 176,
+      "height": 176
+     },
+     "common_body_08": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 172,
+      "height": 172
+     },
+     "common_body_09": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 172,
+      "height": 172
+     },
+     "common_body_10": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 172,
+      "height": 172
+     },
+     "common_body_11": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 172,
+      "height": 172
+     },
+     "common_body_12": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 170,
+      "height": 170
+     },
+     "common_body_13": {
+      "x": 0.0,
+      "y": -0.0,
+      "width": 168,
+      "height": 168
+     }
+    }
+   }
+  }
+ ],
+ "events": {},
+ "animations": {
+  "common": {
+   "slots": {
+    "body": {
+     "attachment": [
+      {
+       "name": "common_body_00"
+      },
+      {
+       "name": "common_body_01",
+       "time": 0.05
+      },
+      {
+       "name": "common_body_02",
+       "time": 0.1
+      },
+      {
+       "name": "common_body_03",
+       "time": 0.15
+      },
+      {
+       "name": "common_body_04",
+       "time": 0.2
+      },
+      {
+       "name": "common_body_05",
+       "time": 0.25
+      },
+      {
+       "name": "common_body_06",
+       "time": 0.3
+      },
+      {
+       "name": "common_body_07",
+       "time": 0.35
+      },
+      {
+       "name": "common_body_08",
+       "time": 0.4
+      },
+      {
+       "name": "common_body_09",
+       "time": 0.45
+      },
+      {
+       "name": "common_body_10",
+       "time": 0.5
+      },
+      {
+       "name": "common_body_11",
+       "time": 0.55
+      },
+      {
+       "name": "common_body_12",
+       "time": 0.6
+      },
+      {
+       "name": "common_body_13",
+       "time": 0.65
+      },
+      {
+       "time": 0.7,
+       "name": "common_body_13"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
