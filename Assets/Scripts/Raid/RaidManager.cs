@@ -191,7 +191,7 @@ public class RaidManager : Singleton<RaidManager>
         Connect();
     }
 
-    // 다른 컨텐츠 중, 내 도전 단계(클리어 단계 + 1) 초과, 추천 스테이지 미도달이면 안내
+    // 다른 컨텐츠 중, 내 도전 단계(클리어 단계 + 1) 초과면 안내
     public static bool CanEnterStep(int _step)
     {
         string message = InGameManager.Instance.CurInGameType != InGameType.Stage_Normal ? StringManager.Instance.GetStringText("Msg_CannotMoveStage") : GetStepLockText(_step);
@@ -202,17 +202,12 @@ public class RaidManager : Singleton<RaidManager>
         return false;
     }
 
-    // 입장 불가 사유. 입장 가능하면 null
+    // 입장 불가 사유. 입장 가능하면 null (추천 스테이지 제한은 일단 뺌 — 사용자 요청)
     public static string GetStepLockText(int _step)
     {
         // 단계는 방 이름에서 오므로 차트에 없는 값일 수 있음
-        DungeonData dungeonData = GetDungeonData(_step);
-        if (dungeonData == null || _step > UserManager.Instance.UserDungeonData.GetStep(DungeonType.Raid) + 1)
+        if (GetDungeonData(_step) == null || _step > UserManager.Instance.UserDungeonData.GetStep(DungeonType.Raid) + 1)
             return StringManager.Instance.GetStringText("Msg_RaidStepLimit");
-
-        int stage = dungeonData.Recommended_Stage;
-        if (stage > UserManager.Instance.UserProfileData.MaxStage)
-            return StringManager.Instance.GetStringText("Msg_RequiredStage", $"{(stage - 1) / 25 + 1}-{(stage - 1) % 25 + 1}");
         return null;
     }
 
